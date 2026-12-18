@@ -2,10 +2,11 @@
 
 [![Website](https://img.shields.io/badge/playnite.goover.dev-Live%20Showcase-ea8024?style=flat-square&logo=googlechrome&logoColor=white)](https://playnite.goover.dev)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://dsc.gg/goover)
 
 Official website, showcase, and package hosting repository for Playnite themes and plugins maintained by [gOOvER](https://github.com/gOOvER).
 
-🌐 **Live Website**: [https://playnite.goover.dev/](https://playnite.goover.dev/)
+🌐 **Live Website**: [https://playnite.goover.dev/](https://playnite.goover.dev/) | 💬 **Discord**: [https://dsc.gg/goover](https://dsc.gg/goover)
 
 ---
 
@@ -58,6 +59,7 @@ npm run dev
 
 If you enjoy these themes and extensions, you can support their continued maintenance and development on Ko-fi:
 
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://dsc.gg/goover)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20gOOvER-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
 
 👉 **[Support gOOvER on Ko-fi](https://ko-fi.com/goover)**
