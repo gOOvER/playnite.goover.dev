@@ -18,7 +18,7 @@ Official website, showcase, and package hosting repository for Playnite themes a
 | **[Penumbra Night](https://github.com/gOOvER/Playnite-Penumbra-Themes)** | Desktop Theme | `1.4.0` | GPL-3.0 | [`.pthm` (6.38 MB)](downloads/Penumbra_Night_Theme_1_4_0.pthm) |
 | **[Penumbra Blur](https://github.com/gOOvER/Playnite-Penumbra-Themes)** | Fullscreen Theme | `1.4.0` | GPL-3.0 | [`.pthm` (3.76 MB)](downloads/Penumbra_Blur_Theme_1_4_0.pthm) |
 | **[DuplicateHiderNG](https://github.com/gOOvER/Playnite-DuplicateHiderNG)** | Generic Plugin | `1.0.0` | MIT | [`.pext` (510 KB)](downloads/goover_DuplicateHiderNG_Plugin_1_0_0.pext) |
-| **[GameActivityNG](https://github.com/gOOvER/playnite-gameactivity-ng)** | Generic Plugin | `1.0.0` | MIT | [`.pext` (2.1 MB)](downloads/goover_GameActivityNG_Plugin_1_0_0.pext) |
+| **[GameActivityNG](https://github.com/gOOvER/playnite-gameactivity-ng)** | Generic Plugin | `1.1.0` | MIT | [`.pext` (2.5 MB)](https://github.com/gOOvER/playnite-gameactivity-ng/releases/download/v1.1.0/goover_GameActivityNG_Plugin_1_1_0.pext) |
 | **[StartPageNG](https://github.com/gOOvER/Playnite-StartPage)** | Generic Plugin | `1.0.0` | MIT | [`.pext` (1.1 MB)](downloads/goover_StartPageNG_Plugin_1_0_0.pext) |
 | **[ThemeExtrasNG](https://github.com/gOOvER/Playnite-ThemeExtras)** | Generic Plugin | `1.0.0` | MIT | [`.pext` (1.2 MB)](downloads/goover_ThemeExtrasNG_Plugin_1_0_0.pext) |
 | **[CheckDLC-NG](https://github.com/gOOvER/playnite-checkdlc-plugin)** | Generic Plugin | `1.0.3` | AGPL-3.0 | [`.pext` (4.5 MB)](downloads/goover_CheckDLCNG_Plugin_1_0_3.pext) |
