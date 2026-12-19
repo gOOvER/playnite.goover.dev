@@ -25,7 +25,7 @@ Official website, showcase, and package hosting repository for Playnite themes a
 | **[PlayerActivitiesNG](https://github.com/gOOvER/playnite-playeractivities-ng)** | Generic Plugin | `1.2.0` | MIT | [`.pext` (1.8 MB)](downloads/playnite-playeractivities-plugin_1_2_0.pext) |
 | **[QuickSearchNG](https://github.com/gOOvER/Playnite-QuickSearch)** | Generic Plugin | `1.0.0` | MIT | [`.pext` (13 MB)](downloads/goover_QuickSearchNG_Plugin_1_0_0.pext) |
 | **[SteamGridDB Metadata NG](https://github.com/gOOvER/Playnite-SteamGridDBMetadataNG)** | Metadata Provider | `1.0.1` | MIT | [`.pext` (185 KB)](downloads/SteamGridDB_Playnite_Metadata_1_0_1.pext) |
-| **[Star Citizen Companion](https://github.com/gOOvER/Playnite-StarCitizen-Companion)** | Generic Plugin | `1.0.0` | AGPL-3.0 | [`.pext` (2.5 MB)](downloads/StarCitizenCompanion_v1.0.0.pext) |
+| **[Star Citizen Telemetry](https://github.com/gOOvER/Playnite-StarCitizen-Telemetry)** | Generic Plugin | `1.0.0` | AGPL-3.0 | [`.pext` (9.5 MB)](https://github.com/gOOvER/Playnite-StarCitizen-Telemetry/releases/download/v1.0.0/StarCitizenTelemetry_v1.0.0.pext) |
 | **[RSI Star Citizen Library](https://github.com/gOOvER/Playnite-StarCitizen-Library)** | Game Library | `1.0.0` | AGPL-3.0 | [`.pext` (35 KB)](downloads/StarCitizenLibrary_v1.0.0.pext) |
 
 ---

@@ -435,38 +435,38 @@ const ADDONS = [
     docId: "starcitizen-library"
   },
   {
-    id: "StarCitizenCompanion_24a1d01b-6c77-42d6-a16a-428e6216e5be",
-    name: "Star Citizen Companion",
-    tagline: "In-depth Roberts Space Industries server telemetry, pilot stats, and fleet manager",
+    id: "StarCitizenTelemetry_24a1d01b-6c77-42d6-a16a-428e6216e5be",
+    name: "Star Citizen Telemetry",
+    tagline: "Official Star Citizen SDK 5.0.0 gRPC Flight Deck, Avionics, Write-API Controls & Flight Log",
     category: "plugin",
     typeLabel: "Generic Plugin",
     version: "1.0.0",
-    releaseDate: "2026-10-06",
-    api: "Playnite SDK 6.18.0 (API 6.2.0+)",
+    releaseDate: "2026-12-19",
+    api: "Playnite SDK 6.18.0 · SC SDK 5.0.0",
     license: "AGPL-3.0",
     icon: "assets/img/starcitizen-companion-icon.png",
     banner: "assets/img/starcitizen-banner.jpg",
     screenshots: [
       "assets/img/starcitizen-banner.jpg"
     ],
-    file: "downloads/StarCitizenCompanion_v1.0.0.pext",
-    fileSize: "2.54 MB",
-    githubUrl: "https://github.com/gOOvER/Playnite-StarCitizen-Companion",
-    addonDbUrl: "https://github.com/gOOvER/Playnite-StarCitizen-Companion",
-    description: "Star Citizen Companion enriches your Star Citizen installation with real-time RSI server status, Game.log parsing, ship fleet inventory, and live session stats. Works hand-in-hand with RSI Star Citizen Library to deliver a complete space sim hub inside Playnite.",
+    file: "https://github.com/gOOvER/Playnite-StarCitizen-Telemetry/releases/download/v1.0.0/StarCitizenTelemetry_v1.0.0.pext",
+    fileSize: "9.45 MB",
+    githubUrl: "https://github.com/gOOvER/Playnite-StarCitizen-Telemetry",
+    addonDbUrl: "https://github.com/gOOvER/Playnite-StarCitizen-Telemetry",
+    description: "Star Citizen Telemetry connects directly to Star Citizen's official SDK 5.0.0 local gRPC Telemetry API (127.0.0.1:2942) with 100% protocol coverage. Stream live flight instruments, all 9 power subsystems, per-face shields, 10-indicator cockpit annunciators, 19 IFCS settings, weapons loadout, force feedback, performance/network stats, and automated flight logs inside a Penumbra-harmonized 3-tab MFD.",
     features: [
-      "Real-time RSI server cluster status (LIVE, PTU, EPTU, Tech Preview) and service outages",
-      "Automated Game.log telemetry extraction: pilot handle, org, server shard, session duration",
-      "Quick launch actions for USER folder management, shader cache wipe, and screenshot directory",
-      "Fleet & ship lookup integration with hangar and manufacturer database",
-      "Seamless integration with RSI Star Citizen Library plugin and Penumbra themes"
+      "Official Star Citizen SDK 5.0.0 local gRPC Telemetry API (100% sc.game.telemetry.v1 coverage, Bearer passphrase auth)",
+      "Penumbra-harmonized 3-Tab MFD: Flight Deck (Pilot, Ship MFD, Avionics & IFCS), Performance & Network, Flight Log & Tools",
+      "Cockpit Annunciator Warning Panel (10 warning indicators + live Hero Alert banner) & all 19 IFCS Flight Control Settings",
+      "Quick Ship Actions powered by the Telemetry Write API (Lights, Gear, VTOL, Doors, Master Modes, Coupled/Decoupled)",
+      "Automatic Flight Log (flight_sessions.json + FlightLog.md) with Lifetime KPIs, live RSI Server Status & Maintenance Tools"
     ],
     changelog: [
-      "v1.0.0 — Production release milestone with modernized telemetry & sidebar",
-      "Updated to Playnite SDK 6.18.0 with flight debriefing storage",
+      "v1.0.0 — Official Star Citizen SDK 5.0.0 gRPC Telemetry release (100% API coverage, 3-tab Penumbra MFD, Write API & Setup Guide)",
+      "Renamed from Star Citizen Companion to Star Citizen Telemetry (same Playnite GUID for seamless upgrade)",
       "v0.1.0 — Initial preview release"
     ],
-    docId: "starcitizen-companion"
+    docId: "starcitizen-telemetry"
   },
   {
     id: "goover_QuickSearchNG_Plugin",
@@ -1920,69 +1920,78 @@ const DOCS_DATA = {
     ]
   },
 
-  "starcitizen-companion": {
-    id: "starcitizen-companion",
-    name: "Star Citizen Companion",
+  "starcitizen-telemetry": {
+    id: "starcitizen-telemetry",
+    name: "Star Citizen Telemetry",
     category: "Game Libraries",
     badge: "Generic Plugin",
     icon: "assets/img/starcitizen-companion-icon.png",
     version: "1.0.0",
-    downloadFile: "downloads/StarCitizenCompanion_v1.0.0.pext",
-    addonId: "StarCitizenCompanion_24a1d01b-6c77-42d6-a16a-428e6216e5be",
-    githubUrl: "https://github.com/gOOvER/Playnite-StarCitizen-Companion",
-    tagline: "In-depth Roberts Space Industries server telemetry, pilot stats, and fleet manager",
+    downloadFile: "https://github.com/gOOvER/Playnite-StarCitizen-Telemetry/releases/download/v1.0.0/StarCitizenTelemetry_v1.0.0.pext",
+    addonId: "StarCitizenTelemetry_24a1d01b-6c77-42d6-a16a-428e6216e5be",
+    githubUrl: "https://github.com/gOOvER/Playnite-StarCitizen-Telemetry",
+    tagline: "Official Star Citizen SDK 5.0.0 gRPC Flight Deck, Avionics, Write-API Controls & Flight Log",
     specs: [
-      { label: "Target Application", value: "Playnite 10+" },
-      { label: "Synergy", value: "Works with RSI Star Citizen Library plugin" },
-      { label: "Engineering & QA", value: "AI-Audited & Refactored by gOOvER" },
-      { label: "License", value: "GNU AGPL-3.0" },
-      { label: "Telemetry", value: "Live RSI Server Status &amp; Game.log Stream Parser" }
+      { label: "Target Application", value: "Playnite 10+ (SDK 6.18.0)" },
+      { label: "Telemetry Protocol", value: "Official Star Citizen SDK 5.0.0 gRPC (127.0.0.1:2942)" },
+      { label: "API Coverage", value: "100% sc.game.telemetry.v1 (Read Stream + Write Actions)" },
+      { label: "Synergy", value: "Works with RSI Star Citizen Library & Penumbra Themes" },
+      { label: "License", value: "GNU AGPL-3.0 (Local-Only, Non-Commercial)" }
     ],
     sections: [
       {
-        title: "🛰️ 1. RSI Server Cluster Health Monitoring",
+        title: "🔑 1. Setup Guide: Find Your Game Telemetry Passphrase in Star Citizen",
         content: `
-          <p><strong>Star Citizen Companion</strong> monitors the health of Roberts Space Industries services in real-time. Displays live operational status for LIVE, PTU, EPTU, and Tech Preview channels directly inside Playnite, warning you of service outages, matchmaking degradation, or scheduled maintenance windows.</p>
+          <p><strong>Star Citizen Telemetry</strong> connects directly to Star Citizen's built-in local gRPC server (<code>127.0.0.1:2942</code>) using a Bearer passphrase:</p>
+          <ol>
+            <li>Launch <strong>Star Citizen</strong> and open <strong>Options</strong> (<code>ESC</code> &rarr; <strong>Options</strong>).</li>
+            <li>Open the <strong>Comms, FOIP, VR &amp; Head Tracking</strong> tab.</li>
+            <li>Scroll to <strong>Game Telemetry</strong>, make sure it is <strong>enabled</strong>, and click <strong>Copy Passphrase</strong> (or generate one if empty).</li>
+            <li>In Playnite, open <strong>Add-ons &rarr; Extension Settings &rarr; Generic &rarr; STAR CITIZEN TELEMETRY</strong>.</li>
+            <li>Paste the passphrase into <strong>Telemetry Passphrase</strong>, keep Host <code>127.0.0.1</code> and Port <code>2942</code>, and click <strong>Save</strong>.</li>
+            <li>Open the <strong>STAR CITIZEN TELEMETRY</strong> sidebar view — live telemetry connects automatically!</li>
+          </ol>
+          <p><em>Note:</em> If you generate a new passphrase in Star Citizen while connected, the stream closes with <code>UNAUTHENTICATED</code>. Paste the new passphrase in Playnite Settings and click <strong>Retry Connect</strong>.</p>
         `
       },
       {
-        title: "📋 2. Game.log Continuous Telemetry & Pilot Stats",
+        title: "📊 2. Enable Performance &amp; Network Telemetry (displayinfo)",
         content: `
-          <p>Automatically monitors your active <code>Game.log</code> file to extract live telemetry during and after flight sessions:</p>
+          <p>By default, Star Citizen only streams detailed Client FPS, Frame/Main/Render/GPU timings, VRAM, Server FPS/Hitches, Ping, Packet Loss, Bandwidth, Shard Name/ID, and Universe Clock when <code>server.game.telemetry.debug.displayinfo</code> is enabled:</p>
           <ul>
-            <li>Pilot Handle, Account ID, and Organization affiliation.</li>
-            <li>Current server shard ID, region (US, EU, AP), and cluster instance.</li>
-            <li>Session flight duration, launch timestamps, and exit code diagnostics.</li>
+            <li><strong>Per-Session (In-Game Console):</strong> Press <code>~</code> (US) or <code>^</code> (DE) in Star Citizen and enter <code>server.game.telemetry.debug.displayinfo 1</code>.</li>
+            <li><strong>Persistent (Recommended — USER.cfg):</strong> Open or create <code>StarCitizen\\LIVE\\USER.cfg</code> and add:<br/><code>server.game.telemetry.debug.displayinfo = 1</code></li>
           </ul>
         `
       },
       {
-        title: "🚀 3. Fleet & Ship Inventory Manager",
+        title: "🚀 3. Penumbra-Harmonized 3-Tab MFD Flight Deck",
         content: `
-          <p>Inspect your personal hangar fleet directly within Playnite:</p>
           <ul>
-            <li>Manufacturer lookups (Anvil, Aegis, Drake, Origin, RSI, Crusader, MISC).</li>
-            <li>Ship specifications, crew capacity, cargo SCU, and flight role details.</li>
+            <li><strong>Flight Deck:</strong> Pilot &amp; Bio-Telemetry (handle, aUEC wallet &amp; session delta, star-map hierarchy, seat name, jurisdiction, Armistice/CrimeStat/Intoxication, vitals + gravity/pressure/radiation, tracked contract with deadline countdown), Ship MFD (Master Mode + spooling, Speed/Altitude/Heading/G-Force + VSI/Atmo/Peak G/Boost Output, Hydrogen &amp; Quantum fuel, per-face Shields, Hull, all 9 power subsystems, Gear/VTOL/Transform/Lights/Doors/Turret NVG, Quantum Spool &amp; Calibration bars), plus integrated <strong>Systems &amp; Avionics</strong> below (10-indicator Cockpit Annunciator Warning Panel, all 19 IFCS Settings, individual Weapons Loadout + 8 Fire-Control Settings, Force Feedback &amp; Haptics with stick-shaker stall warning, and Live Events Feed).</li>
+            <li><strong>Performance &amp; Network:</strong> Client Renderer &amp; VRAM, Game Server Performance (FPS, Min/Max frame time, hitches, Shard &amp; Universe Clock), and Network Telemetry (Ping RTT, Packet Loss %, Bandwidth In/Out).</li>
+            <li><strong>Flight Log &amp; Tools:</strong> Automatic flight session logging (<code>flight_sessions.json</code> + <code>FlightLog.md</code>), 4 Lifetime KPIs, live RSI Server Status, and Maintenance &amp; Verse Tools (Shader Cache Cleaner, <code>actionmaps.xml</code> Backup, Screenshots, Log Backups, <code>Game.log</code>).</li>
           </ul>
         `
       },
       {
-        title: "🛠️ 4. Quick Maintenance & Shader Cleansing",
+        title: "🎛️ 4. Quick Ship Actions (Telemetry Write API)",
         content: `
-          <p>Access vital maintenance operations with a single right-click in Playnite:</p>
+          <p>Trigger direct in-game vehicle controls from Playnite via <code>TriggerGameAction</code> (Lights, Landing Gear, VTOL, Coupled/Decoupled, Lock/Unlock/Open/Close Doors, SCM/Stealth Master Modes). Click <strong>Inspect</strong> to query live actions via <code>ListTriggerableActions</code>.</p>
           <ul>
-            <li><strong>Wipe Shader Cache:</strong> Quickly clears DirectX and Vulkan shaders to fix micro-stutters and lighting artifacts after major game patches.</li>
-            <li><strong>USER Folder Backup &amp; Restore:</strong> Preserves your custom control binds, HOTAS curves, and graphics overrides before major game wipes.</li>
+            <li><code>MAP_INACTIVE</code> means the vehicle control map is currently inactive (e.g. you are on foot).</li>
+            <li><code>FILTERED</code> means the game is currently blocking actions (menu, cutscene, or incapacitated).</li>
           </ul>
         `
       },
       {
-        title: "🛡️ 5. AI Refactoring & Debriefing Storage",
+        title: "🩺 5. Quick Troubleshooting",
         content: `
-          <p>Engineered with AI auditing for optimal performance:</p>
           <ul>
-            <li><strong>Non-Blocking Stream Parser:</strong> Reads <code>Game.log</code> incrementally using file-share read flags without locking the game engine.</li>
-            <li><strong>Flight Debriefing Archive:</strong> Stores historic flight session debriefings locally so you can review flight hours and server performance trends over time.</li>
+            <li><strong>WAITING FOR GAME (UNAVAILABLE):</strong> Start Star Citizen and ensure Game Telemetry is enabled with a passphrase.</li>
+            <li><strong>AUTH FAILED (UNAUTHENTICATED):</strong> Re-copy your current passphrase from Star Citizen and click <strong>Retry Connect</strong>.</li>
+            <li><strong>RATE LIMITED (RESOURCE_EXHAUSTED):</strong> Triggered by repeated invalid passphrases; the plugin automatically backs off and retries.</li>
+            <li><strong>Full Guide on GitHub:</strong> See <a href="https://github.com/gOOvER/Playnite-StarCitizen-Telemetry/blob/main/docs/SETUP-GUIDE.md" target="_blank" rel="noopener noreferrer">docs/SETUP-GUIDE.md</a>.</li>
           </ul>
         `
       }
