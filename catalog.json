@@ -8,15 +8,16 @@
       "name": "NiteForge Manager",
       "type": "GenericPlugin",
       "category": "plugin",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "releaseDate": "2026-12-20",
-      "packageUrl": "https://github.com/NiteForge/NiteForge-Manager/releases/download/v1.0.1/NiteForgeManager_v1.0.1.pext",
+      "packageUrl": "https://github.com/NiteForge/NiteForge-Manager/releases/download/v1.0.2/NiteForgeManager_v1.0.2.pext",
       "fileSize": "140 KB",
       "repoUrl": "https://github.com/NiteForge/NiteForge-Manager",
       "docsUrl": "https://niteforge.dev",
       "iconUrl": "https://niteforge.dev/assets/img/niteforge-logo.png",
       "description": "In-Playnite extension store and automatic updater for all NiteForge plugins and Penumbra themes.",
       "changelog": [
+        "v1.0.2 - Compact multi-column card grid with addon icons and clean Update/Install/Reinstall button hierarchy.",
         "v1.0.1 - Fixed startup CLR crash by dispatching update notifications onto the WPF UI thread.",
         "v1.0.0 - Initial release with automatic startup update checks, notifications, 1-click install/update, and DE/EN localization."
       ]
