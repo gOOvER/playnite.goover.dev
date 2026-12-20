@@ -1,5 +1,5 @@
 /**
- * playnite.goover.dev — Client Logic
+ * niteforge.dev — Client Logic
  * Showcase, filtering, 1-click install protocol handler, modals, package downloads,
  * and comprehensive documentation hub for Penumbra Themes & NG Plugins.
  */
@@ -563,7 +563,7 @@ const DOCS_DATA = {
       { label: "Target Application", value: "Playnite 10+ (Desktop Mode)" },
       { label: "Theme API Version", value: "2.9.0" },
       { label: "License", value: "GNU GPL-3.0" },
-      { label: "Engineering & QA", value: "AI-Audited & Refactored by gOOvER" },
+      { label: "Maintainer", value: "gOOvER (NiteForge)" },
       { label: "Corner Radius", value: "Strict 8px (ControlCornerRadius / 8,8,0,0 tabs)" },
       { label: "Recommended Extensions", value: "GameActivityNG, ThemeExtrasNG, SuccessStory, HowLongToBeat, CheckDLCNG" }
     ],
@@ -748,7 +748,7 @@ const DOCS_DATA = {
       { label: "Target Application", value: "Playnite 10+ (Desktop Mode)" },
       { label: "Theme API Version", value: "2.9.0" },
       { label: "License", value: "GNU GPL-3.0" },
-      { label: "Engineering & QA", value: "AI-Audited & Refactored by gOOvER" },
+      { label: "Maintainer", value: "gOOvER (NiteForge)" },
       { label: "OLED Contrast", value: "Obsidian Black (#07080a) with Electric Cyan Glow" },
       { label: "Corner Radius", value: "Strict 8px on all containers, dialogs & buttons" },
       { label: "Recommended Extensions", value: "GameActivityNG, ThemeExtrasNG, CheckDLCNG, DuplicateHiderNG, SuccessStory, HowLongToBeat, NewsViewer" }
@@ -923,7 +923,7 @@ const DOCS_DATA = {
       { label: "Target Application", value: "Playnite 10+ (Fullscreen Mode)" },
       { label: "Controls", value: "Full Gamepad (Xbox, DualSense, Steam Deck) & Keyboard" },
       { label: "License", value: "GNU GPL-3.0" },
-      { label: "Engineering & QA", value: "AI-Audited & Refactored by gOOvER" },
+      { label: "Maintainer", value: "gOOvER (NiteForge)" },
       { label: "Target Devices", value: "Living-room TVs, Steam Deck, ROG Ally, Legion Go, PC Consoles" },
       { label: "Recommended Extensions", value: "ThemeModifier, DuplicateHiderNG, GameActivityNG, SuccessStory, ExtraMetadataLoader, CheckDLCNG" }
     ],
@@ -1039,7 +1039,7 @@ const DOCS_DATA = {
       { label: "Target Application", value: "Playnite 10+" },
       { label: "SDK Version", value: "Playnite SDK 6.18.0 (.NET 4.6.2)" },
       { label: "License", value: "MIT License" },
-      { label: "Engineering & QA", value: "AI-Audited & Refactored by gOOvER" },
+      { label: "Maintainer", value: "gOOvER (NiteForge)" },
       { label: "Theme Controls", value: "DuplicateHider_SourceSelector, DuplicateHider_SourceSelector1-9" },
       { label: "Predecessor", value: "felixkmh/DuplicateHider (Full 100% config migration)" }
     ],
@@ -1164,7 +1164,7 @@ const DOCS_DATA = {
     specs: [
       { label: "Target Application", value: "Playnite 10+" },
       { label: "Hardware Providers", value: "NVIDIA NVML (Driver), AIDA64, MSI Afterburner, RTSS, HWiNFO (Shared Memory / Gadget), LibreHardwareMonitor, WMI, PerfCounters" },
-      { label: "Engineering & QA", value: "AI-Audited & Refactored by gOOvER" },
+      { label: "Maintainer", value: "gOOvER (NiteForge)" },
       { label: "License", value: "MIT License" },
       { label: "Theme SourceName", value: "GameActivity" },
       { label: "Data Export", value: "CSV Session Logs, JSON Backup, QuickSearch" },
@@ -1475,7 +1475,7 @@ const DOCS_DATA = {
     specs: [
       { label: "Target Application", value: "Playnite 10+" },
       { label: "SDK Version", value: "Playnite SDK 6.18.0 (.NET 4.6.2)" },
-      { label: "Engineering & QA", value: "AI-Audited & Refactored by gOOvER" },
+      { label: "Maintainer", value: "gOOvER (NiteForge)" },
       { label: "License", value: "MIT License" },
       { label: "Built-in Views", value: "Game Shelves, Clock, Weekly Activity, Most Played, Achievements" },
       { label: "Predecessor", value: "felixkmh/StartPage (Full 100% config migration)" }
@@ -1607,7 +1607,7 @@ const DOCS_DATA = {
     specs: [
       { label: "Target Application", value: "Playnite 10+" },
       { label: "Theme API Support", value: "Both 'ThemeExtrasNG' and 'ThemeExtras' sources" },
-      { label: "Engineering & QA", value: "AI-Audited & Refactored by gOOvER" },
+      { label: "Maintainer", value: "gOOvER (NiteForge)" },
       { label: "License", value: "MIT License" },
       { label: "Thread Safety", value: "Full UI Dispatcher synchronization for link collections" }
     ],
@@ -1698,7 +1698,7 @@ const DOCS_DATA = {
     specs: [
       { label: "Target Application", value: "Playnite 10+" },
       { label: "Supported Channels", value: "LIVE, PTU, EPTU, HOTFIX, TECH-PREVIEW" },
-      { label: "Engineering & QA", value: "AI-Audited & Refactored by gOOvER" },
+      { label: "Maintainer", value: "gOOvER (NiteForge)" },
       { label: "License", value: "GNU AGPL-3.0" },
       { label: "Launcher Routing", value: "AutomaticPlayController (RSI Launcher 2.0)" },
       { label: "Features", value: "Pilot name detection, Shard cluster logging, Quick folder shortcuts" }
@@ -1787,7 +1787,7 @@ const DOCS_DATA = {
     specs: [
       { label: "Target Application", value: "Playnite 10+ (API 6.2.0+)" },
       { label: "Supported Stores", value: "Steam, GOG, Epic Games, EA App, PSN, eShop" },
-      { label: "Engineering & QA", value: "AI-Audited & Refactored by gOOvER" },
+      { label: "Maintainer", value: "gOOvER (NiteForge)" },
       { label: "License", value: "MIT License" },
       { label: "Theme Controls", value: "PluginButton, PluginListDlcAll, PluginListDlcOwned, PluginListDlcNotOwned" },
       { label: "Companion Themes", value: "Penumbra Dawn, Penumbra Night (Built-in DLC Cards)" }
@@ -1876,7 +1876,7 @@ const DOCS_DATA = {
     specs: [
       { label: "Target Application", value: "Playnite 10+ (API 6.2.0+)" },
       { label: "Supported Networks", value: "Steam Community, GOG Galaxy, EA App" },
-      { label: "Engineering & QA", value: "AI-Audited & Refactored by gOOvER" },
+      { label: "Maintainer", value: "gOOvER (NiteForge)" },
       { label: "License", value: "MIT License" },
       { label: "Theme Integration", value: "Penumbra Dawn &amp; Night Social Panels" }
     ],
@@ -2011,7 +2011,7 @@ const DOCS_DATA = {
     specs: [
       { label: "Target Application", value: "Playnite 10+" },
       { label: "SDK Version", value: "Playnite SDK 6.18.0 (.NET 4.6.2)" },
-      { label: "Engineering & QA", value: "AI-Audited & Refactored by gOOvER" },
+      { label: "Maintainer", value: "gOOvER (NiteForge)" },
       { label: "License", value: "MIT License" },
       { label: "Default Shortcuts", value: "Ctrl+F (Local) / Ctrl+Alt+F (Global)" },
       { label: "Predecessor", value: "felixkmh/QuickSearch (Full 100% config migration)" }
@@ -2090,7 +2090,7 @@ const DOCS_DATA = {
       { label: "Target Application", value: "Playnite 10+ (API 6.2.0+)" },
       { label: "SDK Version", value: "Playnite SDK 6.18.0 (.NET 4.6.2)" },
       { label: "API Protocol", value: "SteamGridDB API v2 (OpenAPI 3.1.0 compliant)" },
-      { label: "Engineering & QA", value: "AI-Audited & Refactored by gOOvER" },
+      { label: "Maintainer", value: "gOOvER (NiteForge)" },
       { label: "Supported Platforms", value: "Steam, Epic Games, Origin/EA, Battle.net, Ubisoft Connect" },
       { label: "License", value: "MIT License" }
     ],
@@ -2637,14 +2637,6 @@ function renderDocContent(topicId) {
           </button>
         </div>
       </header>
-
-      <div class="doc-callout callout-ai">
-        <i class="fa-solid fa-wand-magic-sparkles"></i>
-        <div>
-          <strong>AI-Audited &amp; Refactored Engineering:</strong>
-          This add-on was systematically audited, refactored, and performance-optimized using advanced Artificial Intelligence. Critical race conditions, memory leaks, API breaking changes, and thread safety issues from legacy codebases have been rigorously resolved to ensure rock-solid stability and peak performance.
-        </div>
-      </div>
 
       ${(matchedAddon && matchedAddon.changelog && matchedAddon.changelog.length > 0) ? `
         <section class="doc-section-card doc-changelog-card" id="changelog">
@@ -3252,7 +3244,7 @@ window.shareAddon = function(addonId, event) {
 
   const shareData = {
     title: `${item.name} — Playnite Add-on`,
-    text: `Check out ${item.name} (${item.typeLabel} v${item.version}) on playnite.goover.dev:`,
+    text: `Check out ${item.name} (${item.typeLabel} v${item.version}) on niteforge.dev:`,
     url: shareUrl
   };
 
@@ -3284,7 +3276,7 @@ window.shareDoc = function(topicId) {
   const shareUrl = `${origin}/docs.html?topic=${encodeURIComponent(topicId)}`;
 
   const shareData = {
-    title: `${doc ? doc.name : 'Playnite'} Setup Guide — playnite.goover.dev`,
+    title: `${doc ? doc.name : 'Playnite'} Setup Guide — NiteForge`,
     text: `Official documentation and setup guide for ${doc ? doc.name : 'Playnite Add-on'}:`,
     url: shareUrl
   };

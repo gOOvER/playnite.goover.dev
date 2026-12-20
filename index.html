@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NiteForge — Playnite Reforged Ecosystem by gOOvER</title>
-  <meta name="description" content="Discover, download, and 1-click install premium Playnite themes and high-performance plugins crafted by gOOvER. Penumbra Themes, DuplicateHiderNG, GameActivityNG, StartPageNG, ThemeExtrasNG, and more.">
-  <meta name="keywords" content="Playnite, Playnite Themes, Playnite Plugins, Penumbra Theme, DuplicateHiderNG, GameActivityNG, StartPageNG, ThemeExtrasNG, PC Gaming, Game Launcher">
+  <title>NiteForge — Playnite Extensions &amp; Penumbra Themes</title>
+  <meta name="description" content="Actively maintained Playnite 10+ plugins and Penumbra themes by gOOvER. Direct .pext and .pthm downloads, clean .NET 4.6.2 builds, and full documentation.">
+  <meta name="keywords" content="NiteForge, Playnite, Playnite Plugins, Playnite Themes, Penumbra Theme, DuplicateHider Reforged, GameActivity Reforged, Star Citizen Telemetry, PC Gaming">
   <meta name="author" content="gOOvER">
-  
+
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://niteforge.dev/">
-  <meta property="og:title" content="NiteForge — Playnite Reforged Ecosystem by gOOvER">
-  <meta property="og:description" content="Handcrafted, ultra-polished themes & performance-focused plugins built for Playnite 10+.">
+  <meta property="og:title" content="NiteForge — Playnite Extensions &amp; Penumbra Themes">
+  <meta property="og:description" content="Actively maintained Playnite plugins and Penumbra themes with direct .pext and .pthm package downloads.">
   <meta property="og:image" content="https://niteforge.dev/assets/img/social-banner.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://niteforge.dev/assets/img/social-banner.png">
@@ -26,43 +26,41 @@
   <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-  <meta http-equiv="Pragma" content="no-cache">
-  <meta http-equiv="Expires" content="0">
-
   <link rel="stylesheet" href="css/style.css?v=2.2.8">
+  <link rel="stylesheet" href="css/niteforge.css?v=3.0.0">
 </head>
 <body class="playnite-theme">
-  <!-- Header / Navigation Bar -->
+  <!-- Header -->
   <header class="site-header">
     <div class="header-container">
       <a href="#" class="brand-identity">
         <div class="brand-logo-wrapper">
-          <img src="assets/img/niteforge-logo.png" alt="NiteForge Logo" class="brand-logo" width="44" height="44">
-          <span class="logo-glow-ring"></span>
+          <img src="assets/img/niteforge-logo.png" alt="NiteForge Logo" class="brand-logo" width="34" height="34">
         </div>
         <div class="brand-text">
           <span class="brand-name">Nite<span class="accent">Forge</span></span>
-          <span class="brand-sub">Playnite Reforged Ecosystem · niteforge.dev</span>
+          <span class="brand-sub">niteforge.dev</span>
         </div>
       </a>
 
       <nav class="nav-links" id="mainNav">
-        <a href="#catalog" class="nav-link active"><i class="fa-solid fa-shapes"></i> Showcase</a>
-        <a href="docs.html" class="nav-link"><i class="fa-solid fa-book-bookmark"></i> Guides &amp; Docs</a>
-        <a href="#support" class="nav-link"><i class="fa-solid fa-mug-hot"></i> Donate</a>
+        <a href="#catalog" class="nav-link active"><i class="fa-solid fa-shapes"></i> Extensions</a>
+        <a href="docs.html" class="nav-link"><i class="fa-solid fa-book-bookmark"></i> Docs</a>
+        <a href="https://nitevault.dev" target="_blank" rel="noopener noreferrer" class="nav-link external">
+          NiteVault <i class="fa-solid fa-arrow-up-right-from-square mini-icon"></i>
+        </a>
         <a href="https://github.com/NiteForge" target="_blank" rel="noopener noreferrer" class="nav-link external">
           <i class="fa-brands fa-github"></i> GitHub <i class="fa-solid fa-arrow-up-right-from-square mini-icon"></i>
         </a>
       </nav>
 
       <div class="header-actions">
-        <a href="https://ko-fi.com/goover" target="_blank" rel="noopener noreferrer" class="btn btn-kofi-header">
+        <a href="https://donate.goover.dev" target="_blank" rel="noopener noreferrer" class="btn btn-kofi-header">
           <i class="fa-solid fa-heart"></i>
-          <span>Support on Ko-fi</span>
+          <span>Support</span>
         </a>
         <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation Menu">
           <i class="fa-solid fa-bars"></i>
@@ -71,52 +69,72 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero-section">
-    <div class="hero-content">
-      <div class="hero-badge">
-        <span class="badge-dot"></span>
-        <span>AI-Engineered &amp; Audited • Playnite 10+ Ready • Reforged Extensions</span>
-      </div>
-      <h1 class="hero-title">
-        Elevate Your <span class="gradient-text">Playnite</span> Experience
-      </h1>
-      <p class="hero-subtitle">
-        Every add-on in the NiteForge Reforged suite is systematically audited, bugfixed, and performance-optimized using advanced AI engineering alongside expert verification. Built to permanently resolve long-standing crashes, memory leaks, and abandoned upstream repositories — delivering fast, rock-solid, and up-to-date extensions directly to the community.
-      </p>
+  <!-- Compact Developer Hero -->
+  <section class="nf-hero">
+    <div class="container">
+      <div class="nf-hero-grid">
+        <div>
+          <div class="nf-eyebrow">
+            <span class="nf-eyebrow-dot"></span>
+            <span>github.com/NiteForge &middot; Playnite 10+ Ecosystem</span>
+          </div>
+          <h1 class="nf-hero-title">
+            Playnite extensions, <span class="accent">rebuilt right.</span>
+          </h1>
+          <p class="nf-hero-desc">
+            Actively maintained forks of abandoned Playnite plugins alongside original Star Citizen integrations and the Penumbra theme suite. Clean .NET 4.6.2 builds, verified against Playnite SDK 6.18&ndash;6.20, with direct package downloads.
+          </p>
 
-      <div class="hero-cta-group">
-        <a href="#catalog" class="btn btn-primary btn-lg">
-          <i class="fa-solid fa-gamepad"></i>
-          <span>Explore Add-ons</span>
-        </a>
-        <a href="docs.html" class="btn btn-secondary btn-lg">
-          <i class="fa-solid fa-book-open"></i>
-          <span>Guides &amp; Documentation</span>
-        </a>
-      </div>
+          <div class="nf-hero-actions">
+            <a href="#catalog" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-arrow-down"></i>
+              <span>Browse Extensions</span>
+            </a>
+            <a href="docs.html" class="btn btn-secondary btn-lg">
+              <i class="fa-solid fa-book-open"></i>
+              <span>Documentation</span>
+            </a>
+            <a href="https://github.com/NiteForge" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
+              <i class="fa-brands fa-github"></i>
+              <span>Source Code</span>
+            </a>
+          </div>
 
-      <!-- Quick Metrics -->
-      <div class="metrics-strip">
-        <div class="metric-item">
-          <span class="metric-val">13</span>
-          <span class="metric-label">Themes &amp; Plugins</span>
+          <div class="nf-hero-meta">
+            <span><i class="fa-solid fa-puzzle-piece"></i> 11 Plugins</span>
+            <span><i class="fa-solid fa-palette"></i> 3 Penumbra Themes</span>
+            <span><i class="fa-solid fa-code-branch"></i> Open Source (MIT / GPL / AGPL)</span>
+          </div>
         </div>
-        <div class="metric-divider"></div>
-        <div class="metric-item">
-          <span class="metric-val">AI-Powered</span>
-          <span class="metric-label">Bugfixes &amp; Optimizations</span>
-        </div>
-        <div class="metric-divider"></div>
-        <div class="metric-item">
-          <span class="metric-val">8px</span>
-          <span class="metric-label">Penumbra Rounded Contours</span>
-        </div>
-        <div class="metric-divider"></div>
-        <div class="metric-item">
-          <span class="metric-val">Direct</span>
-          <span class="metric-label">Package Hosting (.pext / .pthm)</span>
-        </div>
+
+        <aside class="nf-install-card" aria-label="Quick installation guide">
+          <div class="nf-install-card-head">
+            <span>Quick Install</span>
+            <span class="nf-tag">.pext / .pthm</span>
+          </div>
+          <ol class="nf-install-steps">
+            <li>
+              <span class="nf-step-num">1</span>
+              <div>Download any <code>.pext</code> plugin or <code>.pthm</code> theme package from the catalog below.</div>
+            </li>
+            <li>
+              <span class="nf-step-num">2</span>
+              <div><strong>Double-click</strong> the file or drag &amp; drop it directly onto the open Playnite window.</div>
+            </li>
+            <li>
+              <span class="nf-step-num">3</span>
+              <div>Restart Playnite &mdash; existing legacy settings migrate automatically where supported.</div>
+            </li>
+          </ol>
+          <div class="nf-install-card-foot">
+            <a href="https://dsc.gg/goover" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-discord"></i> Discord Support
+            </a>
+            <a href="docs.html">
+              Setup Guides <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </aside>
       </div>
     </div>
   </section>
@@ -124,22 +142,7 @@
   <!-- Catalog Section -->
   <section class="catalog-section" id="catalog">
     <div class="container">
-      <!-- Mission / Maintenance Callout Banner -->
-      <div class="mission-callout-banner">
-        <div class="mission-callout-icon">
-          <i class="fa-solid fa-robot"></i>
-        </div>
-        <div class="mission-callout-content">
-          <h4>AI-Augmented Engineering &amp; Next-Gen Maintenance</h4>
-          <p>
-            The original upstream authors of many essential Playnite extensions no longer maintain them or take years to address breaking changes. 
-            The <strong>NG Suite</strong> bridges this gap: all projects have been systematically refactored and hardened using <strong>advanced AI pair programming and code auditing</strong>. 
-            From eliminating GDI+ and socket leaks to fixing threading deadlocks, restoring API integrations (SteamKit2, SteamGridDB v2), and modernizing to clean SDK-style .NET 4.6.2/8.0 architectures with automated config migrations — all 100% free and open source.
-          </p>
-        </div>
-      </div>
-
-      <!-- Toolbar / Playnite Style Bar -->
+      <!-- Toolbar -->
       <div class="catalog-toolbar">
         <div class="filter-tabs" id="filterTabs">
           <button class="filter-tab active" data-filter="all">
@@ -159,14 +162,14 @@
         <div class="toolbar-search-wrapper">
           <div class="search-box">
             <i class="fa-solid fa-magnifying-glass search-icon"></i>
-            <input type="text" id="searchInput" placeholder="Search themes & plugins... (Ctrl+K)" autocomplete="off">
+            <input type="text" id="searchInput" placeholder="Search extensions... (Ctrl+K)" autocomplete="off">
             <button id="searchClear" class="search-clear" aria-label="Clear Search"><i class="fa-solid fa-xmark"></i></button>
           </div>
           <div class="view-toggles">
             <button class="view-btn active" id="viewGrid" title="Grid View" aria-label="Grid View">
               <i class="fa-solid fa-border-all"></i>
             </button>
-            <button class="view-btn" id="viewList" title="Detailed List View" aria-label="Detailed List View">
+            <button class="view-btn" id="viewList" title="List View" aria-label="List View">
               <i class="fa-solid fa-list-ul"></i>
             </button>
           </div>
@@ -180,46 +183,25 @@
     </div>
   </section>
 
-  <!-- Support & Donation Section -->
-  <section class="support-section" id="support">
+  <!-- Compact Support Strip -->
+  <section class="nf-support-strip" id="support">
     <div class="container">
-      <div class="support-box">
-        <div class="support-content">
-          <span class="section-tag"><i class="fa-solid fa-heart"></i> Community Backing</span>
-          <h2 class="support-title">Support Continued Development</h2>
-          <p class="support-text">
-            All themes and plugins on <strong>playnite.goover.dev</strong> are completely free, open-source, and created in spare time. 
-            If DuplicateHiderNG cleans up your library, GameActivityNG records your game telemetry, or Penumbra transforms your couch gaming setup, consider supporting continued maintenance and updates with a coffee!
+      <div class="nf-support-bar">
+        <div>
+          <h2>Independent &amp; Open Source</h2>
+          <p>
+            I build and maintain NiteForge, Penumbra Themes, and NiteVault in my spare time. Everything is free and open source &mdash; if my work saves you time or keeps your library running smoothly, a coffee is always appreciated.
           </p>
-
-          <div class="support-actions">
-            <a href="https://ko-fi.com/goover" target="_blank" rel="noopener noreferrer" class="btn btn-kofi-large">
-              <i class="fa-solid fa-mug-hot"></i>
-              <span>Buy gOOvER a Coffee on Ko-fi</span>
-            </a>
-            <a href="https://github.com/gOOvER" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              <i class="fa-brands fa-github"></i>
-              <span>Follow on GitHub</span>
-            </a>
-          </div>
         </div>
-
-        <div class="support-graphic">
-          <div class="kofi-card-preview">
-            <div class="kofi-header">
-              <i class="fa-solid fa-cup-straw-swoosh kofi-cup-icon"></i>
-              <div>
-                <h4>Support @gOOvER</h4>
-                <span>playnite.goover.dev</span>
-              </div>
-            </div>
-            <p class="kofi-desc">"Fueling the next milestones: fast-path artwork pipelines, telemetry integrations, and zero-config game libraries."</p>
-            <div class="kofi-perks">
-              <div class="perk-item"><i class="fa-solid fa-circle-check"></i> 100% goes toward project development</div>
-              <div class="perk-item"><i class="fa-solid fa-circle-check"></i> Early access testing feedback</div>
-              <div class="perk-item"><i class="fa-solid fa-circle-check"></i> Feature request priority consideration</div>
-            </div>
-          </div>
+        <div class="nf-support-actions">
+          <a href="https://donate.goover.dev" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <i class="fa-solid fa-mug-hot"></i>
+            <span>Support on Ko-fi</span>
+          </a>
+          <a href="https://github.com/NiteForge" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <i class="fa-brands fa-github"></i>
+            <span>NiteForge on GitHub</span>
+          </a>
         </div>
       </div>
     </div>
@@ -230,14 +212,14 @@
     <div class="container footer-container">
       <div class="footer-brand">
         <div class="brand-identity">
-          <img src="assets/img/logo.jpg" alt="Logo" class="brand-logo" width="36" height="36">
+          <img src="assets/img/niteforge-logo.png" alt="NiteForge Logo" class="brand-logo" width="32" height="32">
           <span class="brand-name">Nite<span class="accent">Forge</span></span>
         </div>
         <p class="footer-desc">
-          Official showcase, documentation, and package hosting repository for community-driven Playnite themes and actively maintained bugfix releases by <strong>gOOvER</strong>.
+          Playnite Reforged Ecosystem &mdash; maintained by <strong>gOOvER</strong>. Source code, releases, and issue trackers live under <a href="https://github.com/NiteForge" target="_blank" rel="noopener noreferrer">github.com/NiteForge</a>.
         </p>
         <p class="footer-disclaimer">
-          Playnite is an open-source video game library manager created by <a href="https://github.com/JosefNemec" target="_blank" rel="noopener noreferrer">Josef Nemec</a>. This website and its add-ons are independent community projects.
+          Playnite is created by <a href="https://github.com/JosefNemec" target="_blank" rel="noopener noreferrer">Josef Nemec</a>. NiteForge is an independent community project.
         </p>
       </div>
 
@@ -247,7 +229,7 @@
           <li><a href="docs.html?topic=penumbra-dawn">Penumbra Dawn</a></li>
           <li><a href="docs.html?topic=penumbra-night">Penumbra Night</a></li>
           <li><a href="docs.html?topic=penumbra-blur">Penumbra Blur</a></li>
-          <li><a href="docs.html?topic=duplicatehider-ng">DuplicateHiderNG</a></li>
+          <li><a href="docs.html?topic=duplicatehider-ng">DuplicateHider Reforged</a></li>
           <li><a href="docs.html?topic=gameactivity-ng">GameActivity Reforged</a></li>
           <li><a href="docs.html?topic=startpage-ng">StartPage Reforged</a></li>
           <li><a href="docs.html?topic=themeextras-ng">ThemeExtras Reforged</a></li>
@@ -261,20 +243,21 @@
       </div>
 
       <div class="footer-nav-col">
-        <h4>Ecosystem & Links</h4>
+        <h4>Links</h4>
         <ul>
-          <li><a href="https://playnite.link/" target="_blank" rel="noopener noreferrer">Official Playnite Website <i class="fa-solid fa-arrow-up-right-from-square mini-icon"></i></a></li>
-          <li><a href="https://github.com/JosefNemec/PlayniteAddonDatabase" target="_blank" rel="noopener noreferrer">Playnite Addon Database <i class="fa-solid fa-arrow-up-right-from-square mini-icon"></i></a></li>
-          <li><a href="https://github.com/gOOvER" target="_blank" rel="noopener noreferrer">gOOvER GitHub Profile <i class="fa-solid fa-arrow-up-right-from-square mini-icon"></i></a></li>
-          <li><a href="https://ko-fi.com/goover" target="_blank" rel="noopener noreferrer">Ko-fi Support Page <i class="fa-solid fa-arrow-up-right-from-square mini-icon"></i></a></li>
+          <li><a href="https://github.com/NiteForge" target="_blank" rel="noopener noreferrer">NiteForge Organization <i class="fa-solid fa-arrow-up-right-from-square mini-icon"></i></a></li>
+          <li><a href="https://nitevault.dev" target="_blank" rel="noopener noreferrer">NiteVault Web Hub <i class="fa-solid fa-arrow-up-right-from-square mini-icon"></i></a></li>
+          <li><a href="https://dsc.gg/goover" target="_blank" rel="noopener noreferrer">Discord Community <i class="fa-solid fa-arrow-up-right-from-square mini-icon"></i></a></li>
+          <li><a href="https://donate.goover.dev" target="_blank" rel="noopener noreferrer">Donate / Support <i class="fa-solid fa-arrow-up-right-from-square mini-icon"></i></a></li>
+          <li><a href="https://playnite.link/" target="_blank" rel="noopener noreferrer">Playnite Official <i class="fa-solid fa-arrow-up-right-from-square mini-icon"></i></a></li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
       <div class="container footer-bottom-flex">
-        <span>&copy; 2026 <strong>gOOvER</strong> • MIT, GPL-3.0 & AGPL-3.0 Licensed Open Source Software</span>
-        <span>Crafted with <i class="fa-solid fa-heart accent"></i> for the Playnite Community</span>
+        <span>&copy; 2026 <strong>gOOvER</strong> &middot; NiteForge Open Source</span>
+        <span>MIT / GPL-3.0 / AGPL-3.0</span>
       </div>
     </div>
   </footer>
@@ -290,8 +273,8 @@
   </div>
 
   <!-- Toast Notification -->
-  <div class="toast-container" id="toastContainer"></div>
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
 
-  <script src="js/app.js?v=2.2.8"></script>
+  <script src="js/app.js?v=3.0.0"></script>
 </body>
 </html>

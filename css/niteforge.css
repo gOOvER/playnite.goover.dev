@@ -1,0 +1,677 @@
+/* ==========================================================================
+   NiteForge — Modern Developer Platform Design System (2026)
+   Clean Obsidian surfaces, 1px hairline borders, Forge Orange + Midnight Blue.
+   Zero neon glow blobs, zero gimmicky bounce animations.
+   ========================================================================== */
+
+:root {
+  --bg-darkest: #06080c;
+  --bg-base: #080a0f;
+  --bg-surface: #0e1118;
+  --bg-surface-elevated: #141822;
+  --bg-surface-hover: #1a202d;
+  --bg-glass-nav: rgba(8, 10, 15, 0.84);
+  --bg-panel: #0e1118;
+
+  --accent-playnite: #ea8024;
+  --accent-playnite-light: #f3913b;
+  --accent-playnite-dark: #c96814;
+  --accent-playnite-glow: rgba(234, 128, 36, 0.16);
+  --accent-playnite-subtle: rgba(234, 128, 36, 0.1);
+
+  --accent-cyan: #38bdf8;
+  --accent-cyan-glow: rgba(56, 189, 248, 0.14);
+  --accent-cyan-subtle: rgba(56, 189, 248, 0.08);
+  --accent-cobalt: #2563eb;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-medium: rgba(255, 255, 255, 0.12);
+  --border-accent: rgba(234, 128, 36, 0.42);
+
+  --radius-sm: 6px;
+  --radius-base: 8px;
+  --radius-lg: 10px;
+
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+body {
+  background-color: var(--bg-base);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+  background-size: 56px 56px;
+  background-attachment: scroll;
+  color: var(--text-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Subtle top fade so grid melts cleanly into solid obsidian */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(ellipse 85% 45% at 50% -10%, rgba(37, 99, 235, 0.09) 0%, rgba(8, 10, 15, 0) 60%),
+              linear-gradient(to bottom, transparent 0%, var(--bg-base) 58%);
+}
+
+.container {
+  max-width: 1240px;
+}
+
+h1, h2, h3, h4 {
+  letter-spacing: -0.025em;
+}
+
+/* Remove tacky multi-color rainbow gradient text */
+.gradient-text {
+  background: none;
+  -webkit-background-clip: initial;
+  -webkit-text-fill-color: var(--accent-playnite);
+  color: var(--accent-playnite);
+}
+
+/* ==========================================================================
+   Buttons — Matte, crisp, restrained
+   ========================================================================== */
+
+.btn {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 9px 16px;
+  border-radius: var(--radius-base);
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.btn-lg {
+  padding: 11px 20px;
+  font-size: 0.94rem;
+}
+
+.btn-sm {
+  padding: 6px 12px;
+  font-size: 0.8rem;
+}
+
+.btn-primary {
+  background: var(--accent-playnite);
+  color: #0b0d12;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.btn-primary:hover {
+  background: var(--accent-playnite-light);
+  color: #0b0d12;
+  box-shadow: none;
+  transform: none;
+}
+
+.btn-secondary {
+  background: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  border-color: var(--border-medium);
+}
+
+.btn-secondary:hover {
+  background: var(--bg-surface-hover);
+  border-color: rgba(255, 255, 255, 0.22);
+  transform: none;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--text-secondary);
+  border-color: var(--border-medium);
+}
+
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-primary);
+  border-color: rgba(255, 255, 255, 0.22);
+  transform: none;
+}
+
+/* ==========================================================================
+   Header — Compact 60px Sticky Bar
+   ========================================================================== */
+
+.site-header {
+  background: var(--bg-glass-nav);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-subtle);
+  height: 60px;
+  padding: 0;
+}
+
+.header-container {
+  max-width: 1240px;
+  height: 100%;
+  padding: 0 24px;
+}
+
+.brand-logo-wrapper {
+  width: 34px;
+  height: 34px;
+}
+
+.brand-logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 7px;
+  border: 1px solid var(--border-medium);
+}
+
+.logo-glow-ring {
+  display: none !important;
+}
+
+.brand-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.brand-sub {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.nav-links {
+  gap: 4px;
+}
+
+.nav-link {
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.nav-link i {
+  font-size: 0.78rem;
+  opacity: 0.75;
+}
+
+.btn-kofi-header {
+  background: transparent;
+  border: 1px solid var(--border-medium);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  padding: 6px 12px;
+  box-shadow: none;
+}
+
+.btn-kofi-header:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.22);
+  color: var(--text-primary);
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-kofi-header i {
+  color: var(--accent-playnite);
+}
+
+/* ==========================================================================
+   Hero — Compact, Asymmetric, Editorial Developer Layout
+   ========================================================================== */
+
+.nf-hero {
+  padding: 52px 0 36px;
+  border-bottom: 1px solid var(--border-subtle);
+  position: relative;
+  z-index: 1;
+}
+
+.nf-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.85fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.nf-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent-cyan);
+  letter-spacing: 0.02em;
+  margin-bottom: 14px;
+}
+
+.nf-eyebrow-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-cyan);
+}
+
+.nf-hero-title {
+  font-size: clamp(2rem, 3.6vw, 2.85rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.nf-hero-desc {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  max-width: 58ch;
+  margin-bottom: 24px;
+}
+
+.nf-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.nf-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.nf-hero-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nf-hero-meta i {
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+}
+
+/* Right-hand Quickstart Card */
+.nf-install-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.nf-install-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.02);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.nf-install-card-head .nf-tag {
+  color: var(--accent-playnite);
+  font-weight: 600;
+}
+
+.nf-install-steps {
+  list-style: none;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nf-install-steps li {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  gap: 10px;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.nf-step-num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--accent-playnite);
+  background: var(--accent-playnite-subtle);
+  border: 1px solid rgba(234, 128, 36, 0.25);
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nf-install-steps strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.nf-install-steps code {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  padding: 1px 5px;
+  border-radius: 4px;
+  color: var(--text-primary);
+}
+
+.nf-install-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 16px;
+  border-top: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.015);
+  font-size: 0.8rem;
+}
+
+.nf-install-card-foot a {
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nf-install-card-foot a:hover {
+  color: var(--accent-cyan);
+}
+
+/* ==========================================================================
+   Catalog Toolbar & Cards — Modrinth / Linear Precision
+   ========================================================================== */
+
+.catalog-section {
+  padding: 32px 0 64px;
+}
+
+.catalog-toolbar {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 10px 12px;
+  margin-bottom: 22px;
+  box-shadow: none;
+}
+
+.filter-tab {
+  font-size: 0.84rem;
+  font-weight: 500;
+  padding: 7px 12px;
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  border: 1px solid transparent;
+}
+
+.filter-tab:hover {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-primary);
+}
+
+.filter-tab.active {
+  background: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  border-color: var(--border-medium);
+  box-shadow: none;
+}
+
+.filter-tab .count-pill {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-secondary);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.filter-tab.active .count-pill {
+  background: var(--accent-playnite-subtle);
+  color: var(--accent-playnite);
+}
+
+.search-box {
+  background: var(--bg-base);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.search-box:focus-within {
+  border-color: var(--accent-cyan);
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.15);
+}
+
+.view-toggles {
+  background: var(--bg-base);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 2px;
+}
+
+.view-btn.active {
+  background: var(--bg-surface-elevated);
+  color: var(--text-primary);
+}
+
+/* Cards */
+.items-grid {
+  gap: 18px;
+}
+
+.addon-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: none;
+  transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.addon-card:hover {
+  border-color: var(--border-accent);
+  background: #11151e;
+  transform: none;
+  box-shadow: var(--shadow-md);
+}
+
+.card-banner-wrap {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.card-banner {
+  transition: transform 0.35s ease;
+}
+
+.addon-card:hover .card-banner {
+  transform: scale(1.02);
+}
+
+.badge-version {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.72rem;
+  background: rgba(8, 10, 15, 0.82);
+  border: 1px solid var(--border-medium);
+  color: var(--text-primary);
+}
+
+.badge-tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  border-radius: 5px;
+}
+
+.card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.card-tagline {
+  font-size: 0.855rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.card-meta-bar {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-variant-numeric: tabular-nums;
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* ==========================================================================
+   Compact Support Bar (Replaces bloated Ko-fi marketing block)
+   ========================================================================== */
+
+.nf-support-strip {
+  padding: 0 0 64px;
+}
+
+.nf-support-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 26px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+}
+
+.nf-support-bar h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.nf-support-bar p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  max-width: 64ch;
+}
+
+.nf-support-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Modal & Docs Refinements
+   ========================================================================== */
+
+.modal-overlay {
+  background: rgba(4, 6, 10, 0.78);
+  backdrop-filter: blur(6px);
+}
+
+.modal-dialog {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-tabs {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.modal-tab-btn.active {
+  color: var(--text-primary);
+  border-bottom-color: var(--accent-playnite);
+}
+
+.docs-hero-bar {
+  background: transparent;
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 36px 0 28px;
+}
+
+.docs-hero-title {
+  font-size: 1.9rem;
+  letter-spacing: -0.03em;
+}
+
+.docs-sidebar,
+.doc-section-card,
+.doc-specs-box,
+.modal-card-box {
+  background: var(--bg-surface);
+  border-color: var(--border-subtle);
+  box-shadow: none;
+}
+
+.docs-nav-item.active {
+  background: var(--bg-surface-elevated);
+  border-color: var(--border-medium);
+  color: var(--text-primary);
+}
+
+/* ==========================================================================
+   Footer — Clean & Grounded
+   ========================================================================== */
+
+.site-footer {
+  background: var(--bg-darkest);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  .nf-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .nf-support-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
