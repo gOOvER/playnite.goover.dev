@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-20T09:50:00Z",
+  "addons": [
+    {
+      "id": "NiteForge_Manager_9c4e7a21-5b8d-4f13-a8c2-7e3f19d04b6a",
+      "legacyIds": [],
+      "name": "NiteForge Manager",
+      "type": "GenericPlugin",
+      "category": "plugin",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-20",
+      "packageUrl": "https://github.com/NiteForge/NiteForge-Manager/releases/download/v1.0.0/NiteForgeManager_v1.0.0.pext",
+      "fileSize": "140 KB",
+      "repoUrl": "https://github.com/NiteForge/NiteForge-Manager",
+      "docsUrl": "https://niteforge.dev",
+      "iconUrl": "https://niteforge.dev/assets/img/niteforge-logo.png",
+      "description": "In-Playnite extension store and automatic updater for all NiteForge plugins and Penumbra themes.",
+      "changelog": [
+        "v1.0.0 - Initial release with automatic startup update checks, notifications, 1-click install/update, and DE/EN localization."
+      ]
+    },
+    {
+      "id": "goover_GameActivityNG_Plugin",
+      "legacyIds": ["afbb1a0d-04a1-4d0c-9afa-c6e42ca855b4"],
+      "name": "GameActivity Reforged",
+      "type": "GenericPlugin",
+      "category": "plugin",
+      "version": "1.1.0",
+      "releaseDate": "2026-12-19",
+      "packageUrl": "https://github.com/NiteForge/GameActivity/releases/download/v1.1.0/goover_GameActivityNG_Plugin_1_1_0.pext",
+      "fileSize": "2.51 MB",
+      "repoUrl": "https://github.com/NiteForge/GameActivity",
+      "docsUrl": "https://niteforge.dev/docs.html?topic=gameactivity-ng",
+      "iconUrl": "https://niteforge.dev/assets/img/gameactivity-icon.png",
+      "description": "Gameplay session analytics, playtime trends, and 9-provider live hardware telemetry (NVIDIA NVML, AIDA64, MSI Afterburner, RTSS, HWiNFO, LibreHardwareMonitor).",
+      "changelog": [
+        "v1.1.0 - Added NVIDIA NVML & AIDA64 Shared Memory providers, MSI Afterburner sensor auto-matching, single-row Settings tabs & 100% German localization."
+      ]
+    },
+    {
+      "id": "goover_DuplicateHiderNG_Plugin",
+      "legacyIds": ["felixkmh_DuplicateHider_Plugin"],
+      "name": "DuplicateHider Reforged",
+      "type": "GenericPlugin",
+      "category": "plugin",
+      "version": "1.0.1",
+      "releaseDate": "2026-12-19",
+      "packageUrl": "https://github.com/NiteForge/DuplicateHider/releases/download/v1.0.1/goover_DuplicateHiderNG_Plugin_1_0_1.pext",
+      "fileSize": "300 KB",
+      "repoUrl": "https://github.com/NiteForge/DuplicateHider",
+      "docsUrl": "https://niteforge.dev/docs.html?topic=duplicatehider-ng",
+      "iconUrl": "https://niteforge.dev/assets/img/duplicatehider-icon.png",
+      "description": "Automatically groups and hides duplicate game copies across storefronts based on configurable source priorities.",
+      "changelog": [
+        "v1.0.1 - Modernized .NET 4.6.2 build, performance optimizations, and seamless migration from legacy DuplicateHider."
+      ]
+    },
+    {
+      "id": "goover_CheckDLCNG_Plugin",
+      "legacyIds": ["bf7619d4-942c-414b-a1a7-5c2c66d4a492"],
+      "name": "CheckDLC Reforged",
+      "type": "GenericPlugin",
+      "category": "plugin",
+      "version": "1.0.4",
+      "releaseDate": "2026-12-19",
+      "packageUrl": "https://github.com/NiteForge/CheckDLC/releases/download/v1.0.4/goover_CheckDLCNG_Plugin_1_0_4.pext",
+      "fileSize": "4.29 MB",
+      "repoUrl": "https://github.com/NiteForge/CheckDLC",
+      "docsUrl": "https://niteforge.dev/docs.html?topic=checkdlc-ng",
+      "iconUrl": "https://niteforge.dev/assets/img/checkdlc-icon.png",
+      "description": "Automated multi-store DLC ownership verification, Steam API sync, and store metadata cards.",
+      "changelog": [
+        "v1.0.4 - Non-blocking settings and GOG currency loading, SteamKit2 fixes, and HTML parsing hardening."
+      ]
+    },
+    {
+      "id": "playnite-playeractivities-plugin",
+      "legacyIds": [],
+      "name": "PlayerActivities Reforged",
+      "type": "GenericPlugin",
+      "category": "plugin",
+      "version": "1.2.2",
+      "releaseDate": "2026-12-19",
+      "packageUrl": "https://github.com/NiteForge/PlayerActivities/releases/download/v1.2.2/playnite-playeractivities-plugin_1_2_2.pext",
+      "fileSize": "2.55 MB",
+      "repoUrl": "https://github.com/NiteForge/PlayerActivities",
+      "docsUrl": "https://niteforge.dev/docs.html?topic=playeractivities-ng",
+      "iconUrl": "https://niteforge.dev/assets/img/playeractivities-icon.png",
+      "description": "Friends activity tracker, Steam & GOG community feeds, and social gaming timeline inside Playnite.",
+      "changelog": [
+        "v1.2.2 - Async background migration, hardened URI validation, and SteamKit null guards."
+      ]
+    },
+    {
+      "id": "goover_QuickSearchNG_Plugin",
+      "legacyIds": ["felixkmh_QuickSearch_Plugin"],
+      "name": "QuickSearch Reforged",
+      "type": "GenericPlugin",
+      "category": "plugin",
+      "version": "1.0.1",
+      "releaseDate": "2026-12-19",
+      "packageUrl": "https://github.com/NiteForge/QuickSearch/releases/download/v1.0.1/goover_QuickSearchNG_Plugin_1_0_1.pext",
+      "fileSize": "12.42 MB",
+      "repoUrl": "https://github.com/NiteForge/QuickSearch",
+      "docsUrl": "https://niteforge.dev/docs.html?topic=quicksearch-ng",
+      "iconUrl": "https://niteforge.dev/assets/img/quicksearch-icon.png",
+      "description": "Instant fuzzy-search window for games, commands, ITAD/CheapShark deals, and extension actions.",
+      "changelog": [
+        "v1.0.1 - SDK-style net462 build, Playnite SDK 6.18.0 support, and legacy config migration."
+      ]
+    },
+    {
+      "id": "goover_StartPageNG_Plugin",
+      "legacyIds": ["felixkmh_StartPage_Plugin"],
+      "name": "StartPage Reforged",
+      "type": "GenericPlugin",
+      "category": "plugin",
+      "version": "1.0.0",
+      "releaseDate": "2026-10-04",
+      "packageUrl": "https://niteforge.dev/downloads/goover_StartPageNG_Plugin_1_0_0.pext",
+      "fileSize": "1.13 MB",
+      "repoUrl": "https://github.com/NiteForge/StartPage",
+      "docsUrl": "https://niteforge.dev/docs.html?topic=startpage-ng",
+      "iconUrl": "https://niteforge.dev/assets/img/startpage-icon.png",
+      "description": "Customizable Playnite homepage dashboard with modular grid panels, game shelves, and widgets.",
+      "changelog": [
+        "v1.0.0 - Category shelf grouping, dynamic PlayniteAchievements cache discovery, and crash fixes."
+      ]
+    },
+    {
+      "id": "goover_ThemeExtrasNG_Plugin",
+      "legacyIds": ["felixkmh_ThemeExtras_Plugin"],
+      "name": "ThemeExtras Reforged",
+      "type": "GenericPlugin",
+      "category": "plugin",
+      "version": "1.0.0",
+      "releaseDate": "2026-10-04",
+      "packageUrl": "https://niteforge.dev/downloads/goover_ThemeExtrasNG_Plugin_1_0_0.pext",
+      "fileSize": "1.19 MB",
+      "repoUrl": "https://github.com/NiteForge/ThemeExtras",
+      "docsUrl": "https://niteforge.dev/docs.html?topic=themeextras-ng",
+      "iconUrl": "https://niteforge.dev/assets/img/themeextras-icon.png",
+      "description": "Custom theme controls: interactive 5-star ratings, store banners, completion ComboBoxes, and link favicons.",
+      "changelog": [
+        "v1.0.0 - Dispatcher-synchronized updates, URI normalization, and legacy banner migration."
+      ]
+    },
+    {
+      "id": "SteamGridDB_Playnite_Metadata",
+      "legacyIds": [],
+      "name": "SteamGridDB Metadata Reforged",
+      "type": "MetadataProvider",
+      "category": "plugin",
+      "version": "2.0.0",
+      "releaseDate": "2026-12-19",
+      "packageUrl": "https://github.com/NiteForge/SteamGridDB-Metadata/releases/download/v2.0.0/SteamGridDB_Playnite_Metadata_2_0_0.pext",
+      "fileSize": "100 KB",
+      "repoUrl": "https://github.com/NiteForge/SteamGridDB-Metadata",
+      "docsUrl": "https://niteforge.dev/docs.html?topic=steamgriddb-ng",
+      "iconUrl": "https://niteforge.dev/assets/img/steamgriddb-icon.png",
+      "description": "High-resolution covers, heroes, logos, and icons via SteamGridDB API v2 with multi-platform ID matching and HTTP 429 backoff.",
+      "changelog": [
+        "v2.0.0 - Re-engineered API v2 client, multi-page manual artwork pagination, and epilepsy safety filters."
+      ]
+    },
+    {
+      "id": "goover_FreeGameNotificationsNG_Plugin",
+      "legacyIds": ["FreeGameNotifications_a0f1241a-3c2d-4c8d-9b29-14d28b51b8f0"],
+      "name": "FreeGameNotifications Reforged",
+      "type": "GenericPlugin",
+      "category": "plugin",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-19",
+      "packageUrl": "https://github.com/NiteForge/FreeGameNotifications/releases/download/v1.0.0/goover_FreeGameNotificationsNG_Plugin_1_0_0.pext",
+      "fileSize": "95 KB",
+      "repoUrl": "https://github.com/NiteForge/FreeGameNotifications",
+      "docsUrl": "https://github.com/NiteForge/FreeGameNotifications",
+      "iconUrl": "https://niteforge.dev/assets/img/niteforge-logo.png",
+      "description": "Multi-store free game giveaway notifications across Epic Games Store, Steam, GOG, and GamerPower.",
+      "changelog": [
+        "v1.0.0 - Multi-store giveaway tracking, Playnite SDK 6.18.0 build, and notification history."
+      ]
+    },
+    {
+      "id": "StarCitizenLibrary_d2146b15-4cfc-40cc-93dd-1297e2e0aa49",
+      "legacyIds": [],
+      "name": "RSI Star Citizen Library",
+      "type": "GameLibrary",
+      "category": "library",
+      "version": "1.0.3",
+      "releaseDate": "2026-12-19",
+      "packageUrl": "https://github.com/NiteForge/StarCitizen-Library/releases/download/v1.0.3/StarCitizenLibrary_v1.0.3.pext",
+      "fileSize": "50 KB",
+      "repoUrl": "https://github.com/NiteForge/StarCitizen-Library",
+      "docsUrl": "https://niteforge.dev/docs.html?topic=starcitizen-library",
+      "iconUrl": "https://niteforge.dev/assets/img/starcitizen-icon.png",
+      "description": "Zero-configuration auto-detection and multi-channel launcher (LIVE, PTU, EPTU, HOTFIX, TECH-PREVIEW) for Star Citizen.",
+      "changelog": [
+        "v1.0.3 - Optimized GetPlayActions, fixed RSI sidebar icon click when launcher is running, and cleaned legacy HTML descriptions."
+      ]
+    },
+    {
+      "id": "StarCitizenTelemetry_24a1d01b-6c77-42d6-a16a-428e6216e5be",
+      "legacyIds": [],
+      "name": "STAR CITIZEN TELEMETRY",
+      "type": "GenericPlugin",
+      "category": "plugin",
+      "version": "1.0.1",
+      "releaseDate": "2026-12-19",
+      "packageUrl": "https://github.com/NiteForge/StarCitizen-Telemetry/releases/download/v1.0.1/StarCitizenTelemetry_v1.0.1.pext",
+      "fileSize": "9.45 MB",
+      "repoUrl": "https://github.com/NiteForge/StarCitizen-Telemetry",
+      "docsUrl": "https://niteforge.dev/docs.html?topic=starcitizen-telemetry",
+      "iconUrl": "https://niteforge.dev/assets/img/starcitizen-companion-icon.png",
+      "description": "Official Star Citizen SDK 5.0.0 local gRPC Flight Deck, Avionics, Write-API Quick Ship Actions, live RSI Server Status, and automated Flight Log.",
+      "changelog": [
+        "v1.0.1 - Removed redundant Top Panel RSI status button; live status remains in Flight Log & Tools tab."
+      ]
+    },
+    {
+      "id": "Penumbra_Dawn_Theme",
+      "legacyIds": [],
+      "name": "Penumbra Dawn",
+      "type": "DesktopTheme",
+      "category": "theme",
+      "version": "1.4.0",
+      "releaseDate": "2026-04-27",
+      "packageUrl": "https://niteforge.dev/downloads/Penumbra_Dawn_Theme_1_4_0.pthm",
+      "fileSize": "3.18 MB",
+      "repoUrl": "https://github.com/gOOvER/Penumbra-Themes",
+      "docsUrl": "https://niteforge.dev/docs.html?topic=penumbra-dawn",
+      "iconUrl": "https://niteforge.dev/assets/img/penumbra-icon.png",
+      "description": "Modern dual-palette Playnite Desktop theme with strict 8px rounded contours and fast-path media rotation.",
+      "changelog": [
+        "v1.4.0 - Polished tabs, 8px rounded consistency, UniPlaySong integration, and fast-path ImageRotater controls."
+      ]
+    },
+    {
+      "id": "Penumbra_Night_Theme",
+      "legacyIds": [],
+      "name": "Penumbra Night",
+      "type": "DesktopTheme",
+      "category": "theme",
+      "version": "1.4.0",
+      "releaseDate": "2026-04-27",
+      "packageUrl": "https://niteforge.dev/downloads/Penumbra_Night_Theme_1_4_0.pthm",
+      "fileSize": "6.38 MB",
+      "repoUrl": "https://github.com/gOOvER/Penumbra-Themes",
+      "docsUrl": "https://niteforge.dev/docs.html?topic=penumbra-night",
+      "iconUrl": "https://niteforge.dev/assets/img/penumbra-icon.png",
+      "description": "Deep OLED dark Playnite Desktop theme engineered for high contrast, telemetry tabs, and achievements.",
+      "changelog": [
+        "v1.4.0 - Telemetry & achievements integration, frosted metadata pills, and UniPlaySong controls."
+      ]
+    },
+    {
+      "id": "Penumbra_Blur_Theme",
+      "legacyIds": [],
+      "name": "Penumbra Blur",
+      "type": "FullscreenTheme",
+      "category": "theme",
+      "version": "1.4.0",
+      "releaseDate": "2026-04-27",
+      "packageUrl": "https://niteforge.dev/downloads/Penumbra_Blur_Theme_1_4_0.pthm",
+      "fileSize": "3.76 MB",
+      "repoUrl": "https://github.com/gOOvER/Penumbra-Themes",
+      "docsUrl": "https://niteforge.dev/docs.html?topic=penumbra-blur",
+      "iconUrl": "https://niteforge.dev/assets/img/penumbra-icon.png",
+      "description": "Console-class 10-foot Playnite Fullscreen theme with real-time backdrop blur and controller navigation.",
+      "changelog": [
+        "v1.4.0 - Segmented metadata cards, integrated achievements progress bar, and UniPlaySong overlay."
+      ]
+    }
+  ]
+}
