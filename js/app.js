@@ -48,7 +48,7 @@ const ADDONS = [
   },
   {
     id: "goover_GameActivityNG_Plugin",
-    name: "GameActivityNG",
+    name: "GameActivity Reforged",
     tagline: "Gameplay session analytics, playtime trends, and real-time hardware telemetry",
     category: "plugin",
     typeLabel: "Generic Plugin",
@@ -63,10 +63,10 @@ const ADDONS = [
       "assets/img/gameactivity-details.jpg",
       "assets/img/gameactivity-settings.jpg"
     ],
-    file: "https://github.com/gOOvER/playnite-gameactivity-ng/releases/download/v1.1.0/goover_GameActivityNG_Plugin_1_1_0.pext",
+    file: "https://github.com/NiteForge/GameActivity/releases/download/v1.1.0/goover_GameActivityNG_Plugin_1_1_0.pext",
     fileSize: "2.51 MB",
-    githubUrl: "https://github.com/gOOvER/playnite-gameactivity-ng",
-    addonDbUrl: "https://github.com/gOOvER/playnite-gameactivity-ng",
+    githubUrl: "https://github.com/NiteForge/GameActivity",
+    addonDbUrl: "https://github.com/NiteForge/GameActivity",
     description: "GameActivityNG tracks gameplay sessions, visualizes playtime trends, and monitors live hardware performance directly inside Playnite. Supports NVIDIA NVML (driver-native), AIDA64, MSI Afterburner, RTSS, HWiNFO, LibreHardwareMonitor, Performance Counters, and WMI for FPS, 1%/0.1% Lows, CPU/GPU load, temps, power, and RAM.",
     features: [
       "Real-time hardware telemetry: FPS, 1% & 0.1% Lows, CPU/GPU usage, temperatures, power (W), and RAM",
@@ -86,7 +86,7 @@ const ADDONS = [
   },
   {
     id: "goover_StartPageNG_Plugin",
-    name: "StartPageNG",
+    name: "StartPage Reforged",
     tagline: "Highly customizable homepage dashboard with modular grid panels and widgets",
     category: "plugin",
     typeLabel: "Generic Plugin",
@@ -102,8 +102,8 @@ const ADDONS = [
     ],
     file: "downloads/goover_StartPageNG_Plugin_1_0_0.pext",
     fileSize: "1.13 MB",
-    githubUrl: "https://github.com/gOOvER/Playnite-StartPage",
-    addonDbUrl: "https://github.com/gOOvER/Playnite-StartPage",
+    githubUrl: "https://github.com/NiteForge/StartPage",
+    addonDbUrl: "https://github.com/NiteForge/StartPage",
     description: "StartPageNG transforms Playnite startup with a personal gaming dashboard. Offers an interactive grid editor to split and merge panels, attach dynamic game shelves, clocks, weekly activity charts, and recent achievements.",
     features: [
       "Interactive Grid Edit Mode: split panels horizontally/vertically, merge, and drag-and-drop views",
@@ -124,7 +124,7 @@ const ADDONS = [
   },
   {
     id: "goover_ThemeExtrasNG_Plugin",
-    name: "ThemeExtrasNG",
+    name: "ThemeExtras Reforged",
     tagline: "Custom theme controls, store banners, 5-star ratings, and link favicons",
     category: "plugin",
     typeLabel: "Generic Plugin",
@@ -139,8 +139,8 @@ const ADDONS = [
     ],
     file: "downloads/goover_ThemeExtrasNG_Plugin_1_0_0.pext",
     fileSize: "1.19 MB",
-    githubUrl: "https://github.com/gOOvER/Playnite-ThemeExtras",
-    addonDbUrl: "https://github.com/gOOvER/Playnite-ThemeExtras",
+    githubUrl: "https://github.com/NiteForge/ThemeExtras",
+    addonDbUrl: "https://github.com/NiteForge/ThemeExtras",
     description: "ThemeExtrasNG empowers Playnite themes with custom UI controls: interactive 5-star ratings, store and platform banners, game links with automatic favicons, drop-in completion status ComboBoxes, and mathematical converters.",
     features: [
       "Interactive 5-star rating control (ThemeExtras_UserRating) and display critic/community scores",
@@ -161,7 +161,7 @@ const ADDONS = [
   },
   {
     id: "goover_CheckDLCNG_Plugin",
-    name: "CheckDLCNG",
+    name: "CheckDLC Reforged",
     tagline: "Automated multi-store DLC ownership verification, Steam API sync & store metadata",
     category: "plugin",
     typeLabel: "Generic Plugin",
@@ -175,10 +175,10 @@ const ADDONS = [
       "assets/img/checkdlc-banner.jpg",
       "assets/img/checkdlc-settings.jpg"
     ],
-    file: "https://github.com/gOOvER/playnite-checkdlc-plugin/releases/download/v1.0.4/goover_CheckDLCNG_Plugin_1_0_4.pext",
+    file: "https://github.com/NiteForge/CheckDLC/releases/download/v1.0.4/goover_CheckDLCNG_Plugin_1_0_4.pext",
     fileSize: "4.29 MB",
-    githubUrl: "https://github.com/gOOvER/playnite-checkdlc-plugin",
-    addonDbUrl: "https://github.com/gOOvER/playnite-checkdlc-plugin",
+    githubUrl: "https://github.com/NiteForge/CheckDLC",
+    addonDbUrl: "https://github.com/NiteForge/CheckDLC",
     description: "CheckDLCNG checks and synchronizes downloadable content (DLC) across your digital gaming libraries (Steam, GOG, Epic, etc.). Rebranded and completely modernized by gOOvER with official Steam API integration, SteamKit2 authentication, thread-safe asynchronous checking, and seamless Penumbra theme custom cards.",
     features: [
       "Automated multi-store DLC discovery and ownership verification (Steam, GOG, Epic)",
@@ -200,7 +200,7 @@ const ADDONS = [
   },
   {
     id: "playnite-playeractivities-plugin",
-    name: "PlayerActivitiesNG",
+    name: "PlayerActivities Reforged",
     tagline: "Friends activity tracker, Steam & GOG community feeds, and social gaming timeline",
     category: "plugin",
     typeLabel: "Generic Plugin",
@@ -215,10 +215,10 @@ const ADDONS = [
       "assets/img/playeractivities-settings.jpg",
       "assets/img/playeractivities-settings2.jpg"
     ],
-    file: "https://github.com/gOOvER/playnite-playeractivities-ng/releases/download/v1.2.2/playnite-playeractivities-plugin_1_2_2.pext",
+    file: "https://github.com/NiteForge/PlayerActivities/releases/download/v1.2.2/playnite-playeractivities-plugin_1_2_2.pext",
     fileSize: "2.55 MB",
-    githubUrl: "https://github.com/gOOvER/playnite-playeractivities-ng",
-    addonDbUrl: "https://github.com/gOOvER/playnite-playeractivities-ng",
+    githubUrl: "https://github.com/NiteForge/PlayerActivities",
+    addonDbUrl: "https://github.com/NiteForge/PlayerActivities",
     description: "PlayerActivitiesNG brings social gaming feeds and friend activities into Playnite. Tracks friend gameplay sessions, recently unlocked achievements, and status updates across Steam, GOG, and custom friends lists with an interactive timeline and Penumbra-styled activity feed.",
     features: [
       "Live friend activity feeds from Steam Community and GOG Galaxy",
@@ -276,9 +276,9 @@ const ADDONS = [
       "High-contrast rounded top panel global progress bar"
     ],
     supportedAddons: [
-      { name: "ThemeExtrasNG", role: "5-Star ratings, dynamic platform/store banners & link favicons", badge: "Core Companion", controls: "ThemeExtras_UserRating, Banner" },
-      { name: "GameActivityNG", role: "Playtime curves, session logs & real-time hardware telemetry", badge: "Telemetry Tab", controls: "GameActivity_PluginChartTime, GameActivity_PluginChartLog" },
-      { name: "CheckDLCNG", role: "DLC ownership indicators, store cards & install badges", badge: "DLC Card", controls: "CheckDlc_PluginListDlcAll, CheckDlc_PluginButton" },
+      { name: "ThemeExtras Reforged", role: "5-Star ratings, dynamic platform/store banners & link favicons", badge: "Core Companion", controls: "ThemeExtras_UserRating, Banner" },
+      { name: "GameActivity Reforged", role: "Playtime curves, session logs & real-time hardware telemetry", badge: "Telemetry Tab", controls: "GameActivity_PluginChartTime, GameActivity_PluginChartLog" },
+      { name: "CheckDLC Reforged", role: "DLC ownership indicators, store cards & install badges", badge: "DLC Card", controls: "CheckDlc_PluginListDlcAll, CheckDlc_PluginButton" },
       { name: "DuplicateHiderNG", role: "Unified library entries, source selector ribbons & floating copy button", badge: "Deduplication", controls: "DuplicateHider_SourceSelector, DuplicateHider_ContentControl" },
       { name: "PlayniteAchievements / SuccessStory", role: "Achievement showcase, rarity ribbons & unlocked progress bars", badge: "Achievements Tab", controls: "SuccessStory_PluginList, PlayniteAchievements" },
       { name: "HowLongToBeat", role: "Completion time progress bars and gameplay length estimates", badge: "Overview Bar", controls: "HowLongToBeat_PluginProgressBar" },
@@ -331,9 +331,9 @@ const ADDONS = [
       "Rounded filter pill and dynamic top panel progress bar"
     ],
     supportedAddons: [
-      { name: "ThemeExtrasNG", role: "OLED-styled store & platform banners, ratings & favicons", badge: "Core Companion", controls: "ThemeExtras_UserRating, Banner" },
-      { name: "GameActivityNG", role: "True-black telemetry dashboard, session timeline & hardware curves", badge: "Telemetry Tab", controls: "GameActivity_PluginChartTime, GameActivity_PluginChartLog" },
-      { name: "CheckDLCNG", role: "DLC inventory verification with high-contrast badge styling", badge: "DLC Card", controls: "CheckDlc_PluginListDlcAll, CheckDlc_PluginButton" },
+      { name: "ThemeExtras Reforged", role: "OLED-styled store & platform banners, ratings & favicons", badge: "Core Companion", controls: "ThemeExtras_UserRating, Banner" },
+      { name: "GameActivity Reforged", role: "True-black telemetry dashboard, session timeline & hardware curves", badge: "Telemetry Tab", controls: "GameActivity_PluginChartTime, GameActivity_PluginChartLog" },
+      { name: "CheckDLC Reforged", role: "DLC inventory verification with high-contrast badge styling", badge: "DLC Card", controls: "CheckDlc_PluginListDlcAll, CheckDlc_PluginButton" },
       { name: "DuplicateHiderNG", role: "Unified multi-store copies with obsidian source selector ribbons", badge: "Deduplication", controls: "DuplicateHider_SourceSelector1, DuplicateHider_ContentControl1" },
       { name: "PlayniteAchievements / SuccessStory", role: "Compact lists, achievement datagrid & rarity bar charts", badge: "Achievements Tab", controls: "SuccessStory_PluginList, PlayniteAchievements_AchievementDataGrid" },
       { name: "HowLongToBeat", role: "High-contrast HLTB completion time progress bar", badge: "Overview Bar", controls: "HowLongToBeat_PluginProgressBar" },
@@ -389,10 +389,10 @@ const ADDONS = [
     supportedAddons: [
       { name: "ThemeModifier", role: "Real-time frosted glass backdrop blur & opacity slider control", badge: "Blur Engine", controls: "ThemeModifier Frosted Glass Engine" },
       { name: "DuplicateHiderNG", role: "Controller-friendly unified multi-store source selection", badge: "Deduplication", controls: "DuplicateHider_SourceSelector" },
-      { name: "GameActivityNG", role: "Playtime summary and session details on fullscreen view", badge: "Analytics", controls: "GameActivity_PluginButton" },
+      { name: "GameActivity Reforged", role: "Playtime summary and session details on fullscreen view", badge: "Analytics", controls: "GameActivity_PluginButton" },
       { name: "PlayniteAchievements / SuccessStory", role: "10-foot couch achievement showcase and trophy counts", badge: "Achievements", controls: "SuccessStory_PluginCompactList" },
       { name: "ExtraMetadataLoader", role: "Cinematic game logos and fullscreen video trailers", badge: "Logos & Videos", controls: "ExtraMetadataLoader_LogoLoaderControl" },
-      { name: "CheckDLCNG", role: "DLC inventory verification in 10-foot game details overlay", badge: "DLC Tracker", controls: "CheckDlc_PluginButton" },
+      { name: "CheckDLC Reforged", role: "DLC inventory verification in 10-foot game details overlay", badge: "DLC Tracker", controls: "CheckDlc_PluginButton" },
       { name: "UniPlaySong", role: "Smooth soundtrack music playback during gamepad navigation", badge: "Audio Engine", controls: "UniPlaySong.a1b2c3d4-e5f6-7890" }
     ],
     docId: "penumbra-blur"
@@ -469,7 +469,7 @@ const ADDONS = [
   },
   {
     id: "goover_QuickSearchNG_Plugin",
-    name: "QuickSearchNG",
+    name: "QuickSearch Reforged",
     tagline: "Instant fuzzy-search window for games, commands, ITAD deals, and extension actions",
     category: "plugin",
     typeLabel: "Generic Plugin",
@@ -482,10 +482,10 @@ const ADDONS = [
     screenshots: [
       "assets/img/quicksearch-banner.png"
     ],
-    file: "https://github.com/gOOvER/Playnite-QuickSearch/releases/download/v1.0.1/goover_QuickSearchNG_Plugin_1_0_1.pext",
+    file: "https://github.com/NiteForge/QuickSearch/releases/download/v1.0.1/goover_QuickSearchNG_Plugin_1_0_1.pext",
     fileSize: "12.42 MB",
-    githubUrl: "https://github.com/gOOvER/Playnite-QuickSearch",
-    addonDbUrl: "https://github.com/gOOvER/Playnite-QuickSearch",
+    githubUrl: "https://github.com/NiteForge/QuickSearch",
+    addonDbUrl: "https://github.com/NiteForge/QuickSearch",
     description: "QuickSearchNG introduces a super-fast, fuzzy-matching global search window to Playnite. Launch games, run commands, trigger extension actions, search prices on IsThereAnyDeal or CheapShark, and inspect rich details without touching the mouse. Modernized with SDK-style net462 architecture and backward-compatible settings migration.",
     features: [
       "Instant hotkey access: customizable in-app (Ctrl+F) and global shortcuts",
@@ -507,7 +507,7 @@ const ADDONS = [
   },
   {
     id: "SteamGridDB_Playnite_Metadata",
-    name: "SteamGridDB Metadata Provider NG",
+    name: "SteamGridDB Metadata Reforged",
     tagline: "High-resolution game covers, heroes, logos, and icons via SteamGridDB API v2",
     category: "plugin",
     typeLabel: "Metadata Provider",
@@ -520,10 +520,10 @@ const ADDONS = [
     screenshots: [
       "assets/img/steamgriddb-banner.jpg"
     ],
-    file: "https://github.com/gOOvER/Playnite-SteamGridDBMetadataNG/releases/download/v2.0.0/SteamGridDB_Playnite_Metadata_2_0_0.pext",
+    file: "https://github.com/NiteForge/SteamGridDB-Metadata/releases/download/v2.0.0/SteamGridDB_Playnite_Metadata_2_0_0.pext",
     fileSize: "100 KB",
-    githubUrl: "https://github.com/gOOvER/Playnite-SteamGridDBMetadataNG",
-    addonDbUrl: "https://github.com/gOOvER/Playnite-SteamGridDBMetadataNG",
+    githubUrl: "https://github.com/NiteForge/SteamGridDB-Metadata",
+    addonDbUrl: "https://github.com/NiteForge/SteamGridDB-Metadata",
     description: "Next-generation SteamGridDB metadata provider for Playnite. Completely re-engineered for the official SteamGridDB API v2 with multi-platform ID matching (Steam, Epic, Origin, Battle.net, Ubisoft), automated title fallback, epilepsy safety filters, animated/static image controls, and HTTP 429 rate limit backoff.",
     features: [
       "Multi-platform automated matching using Steam, Epic, Origin, Battle.net, and Ubisoft store IDs",
@@ -1027,7 +1027,7 @@ const DOCS_DATA = {
   "duplicatehider-ng": {
     id: "duplicatehider-ng",
     name: "DuplicateHiderNG",
-    category: "NG Plugins",
+    category: "NiteForge Reforged",
     badge: "Generic Plugin",
     icon: "assets/img/duplicatehider-icon.png",
     version: "1.0.1",
@@ -1152,14 +1152,14 @@ const DOCS_DATA = {
 
   "gameactivity-ng": {
     id: "gameactivity-ng",
-    name: "GameActivityNG",
-    category: "NG Plugins",
+    name: "GameActivity Reforged",
+    category: "NiteForge Reforged",
     badge: "Generic Plugin",
     icon: "assets/img/gameactivity-icon.png",
     version: "1.1.0",
-    downloadFile: "https://github.com/gOOvER/playnite-gameactivity-ng/releases/download/v1.1.0/goover_GameActivityNG_Plugin_1_1_0.pext",
+    downloadFile: "https://github.com/NiteForge/GameActivity/releases/download/v1.1.0/goover_GameActivityNG_Plugin_1_1_0.pext",
     addonId: "goover_GameActivityNG_Plugin",
-    githubUrl: "https://github.com/gOOvER/playnite-gameactivity-ng",
+    githubUrl: "https://github.com/NiteForge/GameActivity",
     tagline: "Gameplay tracking, playtime trends, and real-time hardware telemetry (FPS, CPU/GPU, RAM, Temps, Power)",
     specs: [
       { label: "Target Application", value: "Playnite 10+" },
@@ -1463,14 +1463,14 @@ const DOCS_DATA = {
 
   "startpage-ng": {
     id: "startpage-ng",
-    name: "StartPageNG",
-    category: "NG Plugins",
+    name: "StartPage Reforged",
+    category: "NiteForge Reforged",
     badge: "Generic Plugin",
     icon: "assets/img/startpage-icon.png",
     version: "1.0.0",
     downloadFile: "downloads/goover_StartPageNG_Plugin_1_0_0.pext",
     addonId: "goover_StartPageNG_Plugin",
-    githubUrl: "https://github.com/gOOvER/Playnite-StartPage",
+    githubUrl: "https://github.com/NiteForge/StartPage",
     tagline: "Customizable gaming dashboard with split-grid panels, dynamic shelves, and widgets",
     specs: [
       { label: "Target Application", value: "Playnite 10+" },
@@ -1595,14 +1595,14 @@ const DOCS_DATA = {
 
   "themeextras-ng": {
     id: "themeextras-ng",
-    name: "ThemeExtrasNG",
-    category: "NG Plugins",
+    name: "ThemeExtras Reforged",
+    category: "NiteForge Reforged",
     badge: "Generic Plugin",
     icon: "assets/img/themeextras-icon.png",
     version: "1.0.0",
     downloadFile: "downloads/goover_ThemeExtrasNG_Plugin_1_0_0.pext",
     addonId: "goover_ThemeExtrasNG_Plugin",
-    githubUrl: "https://github.com/gOOvER/Playnite-ThemeExtras",
+    githubUrl: "https://github.com/NiteForge/ThemeExtras",
     tagline: "Custom theme controls, store banners, 5-star ratings, link favicons, and completion status",
     specs: [
       { label: "Target Application", value: "Playnite 10+" },
@@ -1775,14 +1775,14 @@ const DOCS_DATA = {
 
   "checkdlc-ng": {
     id: "checkdlc-ng",
-    name: "CheckDLCNG",
-    category: "NG Plugins",
+    name: "CheckDLC Reforged",
+    category: "NiteForge Reforged",
     badge: "Generic Plugin",
     icon: "assets/img/checkdlc-icon.png",
     version: "1.0.4",
-    downloadFile: "https://github.com/gOOvER/playnite-checkdlc-plugin/releases/download/v1.0.4/goover_CheckDLCNG_Plugin_1_0_4.pext",
+    downloadFile: "https://github.com/NiteForge/CheckDLC/releases/download/v1.0.4/goover_CheckDLCNG_Plugin_1_0_4.pext",
     addonId: "goover_CheckDLCNG_Plugin",
-    githubUrl: "https://github.com/gOOvER/playnite-checkdlc-plugin",
+    githubUrl: "https://github.com/NiteForge/CheckDLC",
     tagline: "Automated multi-store DLC ownership verification, Steam API sync & store metadata",
     specs: [
       { label: "Target Application", value: "Playnite 10+ (API 6.2.0+)" },
@@ -1864,14 +1864,14 @@ const DOCS_DATA = {
 
   "playeractivities-ng": {
     id: "playeractivities-ng",
-    name: "PlayerActivitiesNG",
-    category: "NG Plugins",
+    name: "PlayerActivities Reforged",
+    category: "NiteForge Reforged",
     badge: "Generic Plugin",
     icon: "assets/img/playeractivities-icon.png",
     version: "1.2.2",
-    downloadFile: "https://github.com/gOOvER/playnite-playeractivities-ng/releases/download/v1.2.2/playnite-playeractivities-plugin_1_2_2.pext",
+    downloadFile: "https://github.com/NiteForge/PlayerActivities/releases/download/v1.2.2/playnite-playeractivities-plugin_1_2_2.pext",
     addonId: "playnite-playeractivities-plugin",
-    githubUrl: "https://github.com/gOOvER/playnite-playeractivities-ng",
+    githubUrl: "https://github.com/NiteForge/PlayerActivities",
     tagline: "Friends activity tracker, Steam & GOG community feeds, and social gaming timeline",
     specs: [
       { label: "Target Application", value: "Playnite 10+ (API 6.2.0+)" },
@@ -1999,14 +1999,14 @@ const DOCS_DATA = {
 
   "quicksearch-ng": {
     id: "quicksearch-ng",
-    name: "QuickSearchNG",
-    category: "NG Plugins",
+    name: "QuickSearch Reforged",
+    category: "NiteForge Reforged",
     badge: "Generic Plugin",
     icon: "assets/img/quicksearch-icon.png",
     version: "1.0.1",
-    downloadFile: "https://github.com/gOOvER/Playnite-QuickSearch/releases/download/v1.0.1/goover_QuickSearchNG_Plugin_1_0_1.pext",
+    downloadFile: "https://github.com/NiteForge/QuickSearch/releases/download/v1.0.1/goover_QuickSearchNG_Plugin_1_0_1.pext",
     addonId: "goover_QuickSearchNG_Plugin",
-    githubUrl: "https://github.com/gOOvER/Playnite-QuickSearch",
+    githubUrl: "https://github.com/NiteForge/QuickSearch",
     tagline: "Instant fuzzy-search window for games, commands, ITAD deals, and extension actions",
     specs: [
       { label: "Target Application", value: "Playnite 10+" },
@@ -2077,14 +2077,14 @@ const DOCS_DATA = {
 
   "steamgriddb-ng": {
     id: "steamgriddb-ng",
-    name: "SteamGridDB Metadata Provider NG",
-    category: "NG Plugins",
+    name: "SteamGridDB Metadata Reforged",
+    category: "NiteForge Reforged",
     badge: "Metadata Provider",
     icon: "assets/img/steamgriddb-icon.png",
     version: "2.0.0",
-    downloadFile: "https://github.com/gOOvER/Playnite-SteamGridDBMetadataNG/releases/download/v2.0.0/SteamGridDB_Playnite_Metadata_2_0_0.pext",
+    downloadFile: "https://github.com/NiteForge/SteamGridDB-Metadata/releases/download/v2.0.0/SteamGridDB_Playnite_Metadata_2_0_0.pext",
     addonId: "SteamGridDB_Playnite_Metadata",
-    githubUrl: "https://github.com/gOOvER/Playnite-SteamGridDBMetadataNG",
+    githubUrl: "https://github.com/NiteForge/SteamGridDB-Metadata",
     tagline: "High-resolution game covers, heroes, logos, and icons via SteamGridDB API v2",
     specs: [
       { label: "Target Application", value: "Playnite 10+ (API 6.2.0+)" },
