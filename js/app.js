@@ -8,7 +8,7 @@
 const ADDONS = [
   {
     id: "goover_DuplicateHiderNG_Plugin",
-    name: "DuplicateHiderNG",
+    name: "DuplicateHider Reforged",
     tagline: "Next-gen multi-store game deduplication and source priority management",
     category: "plugin",
     typeLabel: "Generic Plugin",
@@ -21,10 +21,10 @@ const ADDONS = [
     screenshots: [
       "assets/img/duplicatehider-banner.jpg"
     ],
-    file: "https://github.com/gOOvER/Playnite-DuplicateHiderNG/releases/download/v1.0.1/goover_DuplicateHiderNG_Plugin_1_0_1.pext",
+    file: "https://github.com/NiteForge/DuplicateHider/releases/download/v1.0.1/goover_DuplicateHiderNG_Plugin_1_0_1.pext",
     fileSize: "300 KB",
-    githubUrl: "https://github.com/gOOvER/Playnite-DuplicateHiderNG",
-    addonDbUrl: "https://github.com/JosefNemec/PlayniteAddonDatabase/pull/681",
+    githubUrl: "https://github.com/NiteForge/DuplicateHider",
+    addonDbUrl: "https://github.com/NiteForge/DuplicateHider",
     description: "DuplicateHiderNG automatically groups and hides duplicate copies of games across multiple digital storefronts (Steam, GOG, Epic, RSI, Amazon, etc.) based on configurable source priorities. Rebranded and actively maintained continuation of felixkmh's plugin with seamless backward-compatible config migration, ReDoS-protected regex filters, and major hotpath performance optimizations.",
     features: [
       "Drop-in migration preserving existing configurations, custom groups, and priorities",
@@ -279,7 +279,7 @@ const ADDONS = [
       { name: "ThemeExtras Reforged", role: "5-Star ratings, dynamic platform/store banners & link favicons", badge: "Core Companion", controls: "ThemeExtras_UserRating, Banner" },
       { name: "GameActivity Reforged", role: "Playtime curves, session logs & real-time hardware telemetry", badge: "Telemetry Tab", controls: "GameActivity_PluginChartTime, GameActivity_PluginChartLog" },
       { name: "CheckDLC Reforged", role: "DLC ownership indicators, store cards & install badges", badge: "DLC Card", controls: "CheckDlc_PluginListDlcAll, CheckDlc_PluginButton" },
-      { name: "DuplicateHiderNG", role: "Unified library entries, source selector ribbons & floating copy button", badge: "Deduplication", controls: "DuplicateHider_SourceSelector, DuplicateHider_ContentControl" },
+      { name: "DuplicateHider Reforged", role: "Unified library entries, source selector ribbons & floating copy button", badge: "Deduplication", controls: "DuplicateHider_SourceSelector, DuplicateHider_ContentControl" },
       { name: "PlayniteAchievements / SuccessStory", role: "Achievement showcase, rarity ribbons & unlocked progress bars", badge: "Achievements Tab", controls: "SuccessStory_PluginList, PlayniteAchievements" },
       { name: "HowLongToBeat", role: "Completion time progress bars and gameplay length estimates", badge: "Overview Bar", controls: "HowLongToBeat_PluginProgressBar" },
       { name: "ExtraMetadataLoader", role: "High-res transparent game logos & automatic video trailers", badge: "Media Loader", controls: "ExtraMetadataLoader_LogoLoaderControl, VideoLoaderControl" },
@@ -334,7 +334,7 @@ const ADDONS = [
       { name: "ThemeExtras Reforged", role: "OLED-styled store & platform banners, ratings & favicons", badge: "Core Companion", controls: "ThemeExtras_UserRating, Banner" },
       { name: "GameActivity Reforged", role: "True-black telemetry dashboard, session timeline & hardware curves", badge: "Telemetry Tab", controls: "GameActivity_PluginChartTime, GameActivity_PluginChartLog" },
       { name: "CheckDLC Reforged", role: "DLC inventory verification with high-contrast badge styling", badge: "DLC Card", controls: "CheckDlc_PluginListDlcAll, CheckDlc_PluginButton" },
-      { name: "DuplicateHiderNG", role: "Unified multi-store copies with obsidian source selector ribbons", badge: "Deduplication", controls: "DuplicateHider_SourceSelector1, DuplicateHider_ContentControl1" },
+      { name: "DuplicateHider Reforged", role: "Unified multi-store copies with obsidian source selector ribbons", badge: "Deduplication", controls: "DuplicateHider_SourceSelector1, DuplicateHider_ContentControl1" },
       { name: "PlayniteAchievements / SuccessStory", role: "Compact lists, achievement datagrid & rarity bar charts", badge: "Achievements Tab", controls: "SuccessStory_PluginList, PlayniteAchievements_AchievementDataGrid" },
       { name: "HowLongToBeat", role: "High-contrast HLTB completion time progress bar", badge: "Overview Bar", controls: "HowLongToBeat_PluginProgressBar" },
       { name: "ExtraMetadataLoader", role: "High-definition logos & integrated video trailer controls", badge: "Media Loader", controls: "ExtraMetadataLoader_LogoLoaderControl, VideoLoaderControl" },
@@ -388,7 +388,7 @@ const ADDONS = [
     ],
     supportedAddons: [
       { name: "ThemeModifier", role: "Real-time frosted glass backdrop blur & opacity slider control", badge: "Blur Engine", controls: "ThemeModifier Frosted Glass Engine" },
-      { name: "DuplicateHiderNG", role: "Controller-friendly unified multi-store source selection", badge: "Deduplication", controls: "DuplicateHider_SourceSelector" },
+      { name: "DuplicateHider Reforged", role: "Controller-friendly unified multi-store source selection", badge: "Deduplication", controls: "DuplicateHider_SourceSelector" },
       { name: "GameActivity Reforged", role: "Playtime summary and session details on fullscreen view", badge: "Analytics", controls: "GameActivity_PluginButton" },
       { name: "PlayniteAchievements / SuccessStory", role: "10-foot couch achievement showcase and trophy counts", badge: "Achievements", controls: "SuccessStory_PluginCompactList" },
       { name: "ExtraMetadataLoader", role: "Cinematic game logos and fullscreen video trailers", badge: "Logos & Videos", controls: "ExtraMetadataLoader_LogoLoaderControl" },
@@ -412,10 +412,10 @@ const ADDONS = [
     screenshots: [
       "assets/img/starcitizen-banner.jpg"
     ],
-    file: "https://github.com/gOOvER/Playnite-StarCitizen-Library/releases/download/v1.0.3/StarCitizenLibrary_v1.0.3.pext",
+    file: "https://github.com/NiteForge/StarCitizen-Library/releases/download/v1.0.3/StarCitizenLibrary_v1.0.3.pext",
     fileSize: "50 KB",
-    githubUrl: "https://github.com/gOOvER/Playnite-StarCitizen-Library",
-    addonDbUrl: "https://github.com/JosefNemec/PlayniteAddonDatabase/pull/680",
+    githubUrl: "https://github.com/NiteForge/StarCitizen-Library",
+    addonDbUrl: "https://github.com/NiteForge/StarCitizen-Library",
     description: "A native Playnite library plugin that automatically detects, imports, and launches Star Citizen channels (LIVE, PTU, EPTU, HOTFIX, TECH-PREVIEW) without manual path configuration. Includes pilot identity extraction, server shard detection, and RSI Launcher lifecycle tracking.",
     features: [
       "Zero-configuration detection across all local drives and custom directories",
@@ -448,10 +448,10 @@ const ADDONS = [
     screenshots: [
       "assets/img/starcitizen-banner.jpg"
     ],
-    file: "https://github.com/gOOvER/Playnite-StarCitizen-Telemetry/releases/download/v1.0.1/StarCitizenTelemetry_v1.0.1.pext",
+    file: "https://github.com/NiteForge/StarCitizen-Telemetry/releases/download/v1.0.1/StarCitizenTelemetry_v1.0.1.pext",
     fileSize: "9.45 MB",
-    githubUrl: "https://github.com/gOOvER/Playnite-StarCitizen-Telemetry",
-    addonDbUrl: "https://github.com/gOOvER/Playnite-StarCitizen-Telemetry",
+    githubUrl: "https://github.com/NiteForge/StarCitizen-Telemetry",
+    addonDbUrl: "https://github.com/NiteForge/StarCitizen-Telemetry",
     description: "Star Citizen Telemetry connects directly to Star Citizen's official SDK 5.0.0 local gRPC Telemetry API (127.0.0.1:2942) with 100% protocol coverage. Stream live flight instruments, all 9 power subsystems, per-face shields, 10-indicator cockpit annunciators, 19 IFCS settings, weapons loadout, force feedback, performance/network stats, and automated flight logs inside a Penumbra-harmonized 3-tab MFD.",
     features: [
       "Official Star Citizen SDK 5.0.0 local gRPC Telemetry API (100% sc.game.telemetry.v1 coverage, Bearer passphrase auth)",
@@ -1026,14 +1026,14 @@ const DOCS_DATA = {
 
   "duplicatehider-ng": {
     id: "duplicatehider-ng",
-    name: "DuplicateHiderNG",
+    name: "DuplicateHider Reforged",
     category: "NiteForge Reforged",
     badge: "Generic Plugin",
     icon: "assets/img/duplicatehider-icon.png",
     version: "1.0.1",
-    downloadFile: "https://github.com/gOOvER/Playnite-DuplicateHiderNG/releases/download/v1.0.1/goover_DuplicateHiderNG_Plugin_1_0_1.pext",
+    downloadFile: "https://github.com/NiteForge/DuplicateHider/releases/download/v1.0.1/goover_DuplicateHiderNG_Plugin_1_0_1.pext",
     addonId: "goover_DuplicateHiderNG_Plugin",
-    githubUrl: "https://github.com/gOOvER/Playnite-DuplicateHiderNG",
+    githubUrl: "https://github.com/NiteForge/DuplicateHider",
     tagline: "Next-generation store game deduplication and source priority management",
     specs: [
       { label: "Target Application", value: "Playnite 10+" },
@@ -1691,9 +1691,9 @@ const DOCS_DATA = {
     badge: "Library Plugin",
     icon: "assets/img/starcitizen-icon.png",
     version: "1.0.3",
-    downloadFile: "https://github.com/gOOvER/Playnite-StarCitizen-Library/releases/download/v1.0.3/StarCitizenLibrary_v1.0.3.pext",
+    downloadFile: "https://github.com/NiteForge/StarCitizen-Library/releases/download/v1.0.3/StarCitizenLibrary_v1.0.3.pext",
     addonId: "StarCitizenLibrary_d2146b15-4cfc-40cc-93dd-1297e2e0aa49",
-    githubUrl: "https://github.com/gOOvER/Playnite-StarCitizen-Library",
+    githubUrl: "https://github.com/NiteForge/StarCitizen-Library",
     tagline: "Zero-configuration auto-detection & multi-channel launcher for Star Citizen",
     specs: [
       { label: "Target Application", value: "Playnite 10+" },
@@ -1926,9 +1926,9 @@ const DOCS_DATA = {
     badge: "Generic Plugin",
     icon: "assets/img/starcitizen-companion-icon.png",
     version: "1.0.1",
-    downloadFile: "https://github.com/gOOvER/Playnite-StarCitizen-Telemetry/releases/download/v1.0.1/StarCitizenTelemetry_v1.0.1.pext",
+    downloadFile: "https://github.com/NiteForge/StarCitizen-Telemetry/releases/download/v1.0.1/StarCitizenTelemetry_v1.0.1.pext",
     addonId: "StarCitizenTelemetry_24a1d01b-6c77-42d6-a16a-428e6216e5be",
-    githubUrl: "https://github.com/gOOvER/Playnite-StarCitizen-Telemetry",
+    githubUrl: "https://github.com/NiteForge/StarCitizen-Telemetry",
     tagline: "Official Star Citizen SDK 5.0.0 gRPC Flight Deck, Avionics, Write-API Controls & Flight Log",
     specs: [
       { label: "Target Application", value: "Playnite 10+ (SDK 6.18.0)" },
@@ -1990,7 +1990,7 @@ const DOCS_DATA = {
             <li><strong>WAITING FOR GAME (UNAVAILABLE):</strong> Start Star Citizen and ensure Game Telemetry is enabled with a passphrase.</li>
             <li><strong>AUTH FAILED (UNAUTHENTICATED):</strong> Re-copy your current passphrase from Star Citizen and click <strong>Retry Connect</strong>.</li>
             <li><strong>RATE LIMITED (RESOURCE_EXHAUSTED):</strong> Triggered by repeated invalid passphrases; the plugin automatically backs off and retries.</li>
-            <li><strong>Full Guide on GitHub:</strong> See <a href="https://github.com/gOOvER/Playnite-StarCitizen-Telemetry/blob/main/docs/SETUP-GUIDE.md" target="_blank" rel="noopener noreferrer">docs/SETUP-GUIDE.md</a>.</li>
+            <li><strong>Full Guide on GitHub:</strong> See <a href="https://github.com/NiteForge/StarCitizen-Telemetry/blob/main/docs/SETUP-GUIDE.md" target="_blank" rel="noopener noreferrer">docs/SETUP-GUIDE.md</a>.</li>
           </ul>
         `
       }
